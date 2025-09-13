@@ -15,7 +15,7 @@
 <li><a href="https://web.dev/learn/javascript">Oefenen met JavaScript</a></li>
 
 ## Di 2 sep
-<li>College 'Talk over webtechnologie' - Alegemene kennis over HTML, CSS en JS</li>
+<li>College 'Talk over webtechnologie' - Algemene kennis over HTML, CSS en JS</li>
 <br>
 **Workshop CSS**
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/css-basics-properties-en-selectors.md">Elementen inspecteren via Devtools(Elements) op verschillende sites</a></li>
