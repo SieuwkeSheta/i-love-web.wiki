@@ -1,4 +1,5 @@
  ## Ma 1 sep
+### Visitekaartje
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/visitekaartje-ontwerpen-maken-en-online-publiceren.md">Forken en Downloaden van de leertaak, Repository bijwerken en Online publiceren</a></li>
 <li>Schetsen van online visitekaartje <img src="./assets/1e schets visitekaartje.jpg" alt=""></li>
 <br>
@@ -15,6 +16,7 @@
 <li><a href="https://web.dev/learn/javascript">Oefenen met JavaScript</a></li>
 
 ## Di 2 sep
+### Begin in CSS selectoren - Bentoboxen
 <li>College 'Talk over webtechnologie' - Algemene kennis over HTML, CSS en JS</li>
 <br>
 **Workshop CSS**
@@ -25,6 +27,7 @@
 <li>Sanne heeft mij tips gegeven over 'Grid' in CSS</li>
            
 ## Wo 3 sep
+### Breakdownschetsen en "I love web"
 <li><a href="https://github.com/fdnd-task/i-love-web/blob/main/docs/INSTRUCTIONS.md">Instructie over 'i love web'</a></li>
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/breakdown-schets.md">leren breakdown schets, basis structuur van HTML schetsen over de schets van maandag</a></li>
 <li>Een breakdown bij mijn schets gemaakt - <img src="./assets/2e schets visitekaartje.jpg" alt=""></li>
@@ -34,12 +37,14 @@
 <li><a href="https://css-tricks.com/snippets/css/complete-guide-grid/#aa-grid-properties">CSS tricks voor 'Grid'</a></li>
 
 ## Do 4 sep
+### Js cursus begin en nieuwe breakdownschets van visitekaartje
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/js-en-interactie.md">JavaScript en Interactie, inspecteren via Devtools (Console)</a></li>
 <li><a href="https://learnprogramming.online/">Online cursus HTML, CSS en JS. Eerste 55 lessen gratis</a></li>
 <li><a href="https://github.com/fdnd-task/js-fundamentals/blob/main/docs/INSTRUCTIONS.md">Zelfstudie javascript</a></li>
 <li>Een nieuwe breakdown bij mijn schets gemaakt - <img src="./assets/3e schets visitekaartje.jpg" alt=""></li>
       
 ## Vrij 5 Sep
+### Bewijslast op portflow en Code-Design review en feedback van het visitekaartje
 <li>Bewijslast geven over je werk in portflow:
 <br><a href="https://github.com/SieuwkeSheta/your-tribe-profile-card/issues/">https://github.com/SieuwkeSheta/your-tribe-profile-card/issues/</a>
 <br><a href="https://github.com/SieuwkeSheta/your-tribe-profile-card/commits/main/">https://github.com/SieuwkeSheta/your-tribe-profile-card/commits/main/</a></li>
@@ -51,3 +56,41 @@
 <li><a href="https://threejs.org/">Voorbeelden van JS</a></li>
 
 ***
+
+## Ma 8 sep
+### Squad Page 1J
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/squad-page-ontwerpen-en-maken.md">Begonnen aan de Squad Page van 1J met Kevin en Maarten</a></li> Met uitleg over hoe je met een team 1 repository hebt.
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/team-canvas.md">In figma een gezamelijk document aangemaakt om samen online een ontwerp te maken</a></li>
+<li>Rond gelopen over de Amstelcampus en foto's gemaakt voor de Squad Page.
+<li>Gezamelijk ontwerpen maken voor de Squad Page met breakdownschetsen van de verschillende pagina's.
+
+## Di 9 sep
+### 1e CSS Challange - Grid
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/team-canvas.md">1e CSS Challenge, Grid, met oefeningen voor het leren en begrijpen van het "Grid" element in CSS</a></li>
+<li><a href="https://css-generator.netlify.app/">CSS Generator voor het generen van "simpele" CSS elementen zoals Grid en Flex </a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model">Sanne heeft wat uitgelegd over de "Box Model" van CSS</a></li>
+<li>Begonnen aan het bouwen van de website.</li>
+
+## Wo 10 sep
+### Begin responsive design - Media-query
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/responsive-design.md">Devtools gebruiken om de responsiveness te verkennen van websites</a></li>
+<li><a href="https://css-tricks.com/a-complete-guide-to-css-media-queries/">CSS Media-queries uitleg</a></li>
+<li>Een nieuwe breakdownschets gemaakt met een breakpoint van de Squad Page
+<li>Een carrousel geprobeerd te maken met CSS voor de Squad Page van de mugshots.
+
+## Do 11 sep
+### JS cursus "Learn Programming" - eerste 6 onderdelen af
+<li><a href="https://learnprogramming.online/app.html?id=629">Learn Programming website</a></li>
+<li><a href="https://flash.learnprogramming.online/home">Flashcards van de onderdelen die ik heb behandeld</a></li>
+
+## Vrij 12 sep
+### Code-Design review en feedback van de Squad Page.
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/code-design-review-squadpage.md">Uitleg voor de code-design review via issues</a></li>
+<li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/issues">Feedback van de Squad Page in via issues</a></li>
+
+
+
+
+
+
+
