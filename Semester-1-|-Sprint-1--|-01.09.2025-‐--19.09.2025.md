@@ -88,8 +88,19 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/code-design-review-squadpage.md">Uitleg voor de code-design review via issues</a></li>
 <li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/issues">Feedback van de Squad Page in via issues</a></li>
 
+## Ma 15 sep
+Manieren van visuele Hiërarchie aanbrengen in ontwerp:
+- Grootte
+- Kleur contrast / contrast
+- Wit ruimte / positie
+- Animatie 
 
+3 niveaus visuele hiërarchie:
+- belangrijkste informatie
+- belangrijke details
+- achtergrond informatie
 
+Wie is Joshua Porter?
 
 
 
