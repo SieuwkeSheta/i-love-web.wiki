@@ -88,20 +88,26 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/code-design-review-squadpage.md">Uitleg voor de code-design review via issues</a></li>
 <li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/issues">Feedback van de Squad Page in via issues</a></li>
 
+***
+
 ## Ma 15 sep
-Manieren van visuele Hiërarchie aanbrengen in ontwerp:
+### Visuele hiërarchie ###
+<a href="https://designmodo.com/visual-hierarchy/">Manieren van visuele Hiërarchie aanbrengen in ontwerp:</a>
 - Grootte
 - Kleur contrast / contrast
 - Wit ruimte / positie
 - Animatie 
 
-3 niveaus visuele hiërarchie:
+
+<a href="https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/#the-inverted-pyramid-of-writing">3 niveaus visuele hiërarchie:</a>
 - belangrijkste informatie
 - belangrijke details
 - achtergrond informatie
 
-Wie is Joshua Porter?
+<a href="http://bokardo.com/principles-of-user-interface-design/">Wie is Joshua Porter?</a>
+Joshua Porter legt verschillende redenen uit voor het gebruiken van een visuele hiërarchie in een website. Waaronder het aansporen van interactie op een website en het houden van de aandacht op een website.
 
+## Di 16 sep
 
 
 
