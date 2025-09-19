@@ -108,6 +108,7 @@
 Joshua Porter legt verschillende redenen uit voor het gebruiken van een visuele hiërarchie in een website. Waaronder het aansporen van interactie op een website en het houden van de aandacht op een website.
 
 ## Di 16 sep
-
+### 2e CSS Challenge: Transform & Transition
+<li><a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_transform.md">2e CSS Challenge, Transform & Transition, met oefeningen voor het leren en begrijpen van de "Transform" en "Transition" elementen in CSS</a></li>
 
 
