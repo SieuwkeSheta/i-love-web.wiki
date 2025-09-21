@@ -130,7 +130,7 @@ Backface-visibility: hidden <-- Laat achterkant van animatie niet zien
 <li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/blob/main/README.md">'Read Me' van de Squad Page</a></li>
 
 ## Do 18 sep
-Laatste dingen toegevoegd aan de 'Squad Page'.
+### Final ontwerp Squad Page
 
 <a href="https://maartentepoele.github.io/your-tribe-squad-page/">Final ontwerp van de Squad Page</a>
 
