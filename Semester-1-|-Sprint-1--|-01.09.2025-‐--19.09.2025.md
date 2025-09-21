@@ -109,6 +109,35 @@ Joshua Porter legt verschillende redenen uit voor het gebruiken van een visuele 
 
 ## Di 16 sep
 ### 2e CSS Challenge: Transform & Transition
-<li><a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_transform.md">2e CSS Challenge, Transform & Transition, met oefeningen voor het leren en begrijpen van de "Transform" en "Transition" elementen in CSS</a></li>
+<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_transform.md">2e CSS Challenge, Transform & Transition, met oefeningen voor het leren en begrijpen van de "Transform" en "Transition" elementen in CSS</a>
+<br>
+**interessante codes:**
+
+```CSS
+Translate: -0.5px <-- Verplaatst de x-as
+Translate: 0 0.5px <-- Verplaatst de y-as
+Scale: 1em 2em <-- Vergroten 1e breedte 2e hoogte
+Transform-origin: 50% 50% <-- Draaipunt aanpassen
+Rotate: 1turn <-- Draaid volledig
+Transition: 1s 2s <-- 1e is duration 2e is delay
+@media(prefers-reduced-motion:no-preference) transition-duration <-- Kijkt of iemand een instelling aan heeft staan tegen animaties
+Backface-visibility: hidden <-- Laat achterkant van animatie niet zien
+```
+## Wo 17 sep
+### Read Me
+<li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/wrap-up.md">Uitleg over de Read Me, voor je website/project</a></li>
+<li><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github">Uitleg over de syntax van GitHub, dus de manier van schrijven</a></li>
+<li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/blob/main/README.md">'Read Me' van de Squad Page</a></li>
+
+## Do 18 sep
+Laatste dingen toegevoegd aan de 'Squad Page'.
+
+## Vrij 19 sep
+### Connecting Commits
+<img src="https://sieuwkesheta.github.io/i-love-web/assets/connecting-commits.jpg" width="300">
+
+_Connecting commits van de Squad Page_
+
+**Eerst een issue, daarna koppelen aan een commit met (#nummer van de issue)!**
 
 
