@@ -132,6 +132,9 @@ Backface-visibility: hidden <-- Laat achterkant van animatie niet zien
 ## Do 18 sep
 Laatste dingen toegevoegd aan de 'Squad Page'.
 
+<a href="https://maartentepoele.github.io/your-tribe-squad-page/">Final ontwerp van de Squad Page</a>
+
+
 ## Vrij 19 sep
 ### Connecting Commits
 <img src="https://sieuwkesheta.github.io/i-love-web/assets/connecting-commits.jpg" width="300">
