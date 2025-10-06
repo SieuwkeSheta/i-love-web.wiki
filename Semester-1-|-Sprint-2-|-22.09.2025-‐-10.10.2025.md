@@ -14,7 +14,7 @@ Voor de opdracht 'The Client Website' heb ik opdrachtgever 'Ad Connect'
 ## Di 23 sep
 ### 3e CSS Challenge: Gradients 
 
-<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_gradients.md">Sprint Planning</a>
+<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_gradients.md">3e CSS Challenge, Gradients, met oefeningen voor het leren en begrijpen van de "Gradients" elementen in CSS</a>
 
 Verschillende soorten Gradients
 - Linear-gradient <-- Kleur in procent zetten
@@ -74,34 +74,36 @@ Feedback gekregen van medestudenten en een docent:
 
 <a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/layout-in-css.md">Uitleg over verschillende soorten layout in CSS</a>
 
-<img src="https://github.com/user-attachments/assets/d4c40f57-3b53-46ad-9847-e2c329d588e9" width="200">
+<a href="https://github.com/SieuwkeSheta/layout-in-css/issues?q=is%3Aissue%20state%3Aclosed">Opdracht, verschillende CSS Layouts uitgewerkt in issues</a>
 
-_Grid Layout_
+Verschil Flexbox en Grid:
+- Flexbox is in 1 dimensie (een rij OF een kolom) dus richt zich op elementen in één richting
+- Grid is in 2 dimensensies (rijen EN kolommen) dus kan complexe layouts maken
 
+Default layout van elk element is 'Flow Layout'.
+
+<img src="https://github.com/user-attachments/assets/d4c40f57-3b53-46ad-9847-e2c329d588e9" width="300"> _Grid Layout_
 <br>
-<img src="https://github.com/user-attachments/assets/ef5bb322-9a21-4c35-a768-d8d90c284932" width="200">
-
-_Flexible Box Layout (Flexbox)_
-
+<img src="https://github.com/user-attachments/assets/ef5bb322-9a21-4c35-a768-d8d90c284932" width="300"> _Flexible Box Layout (Flexbox)_
 <br>
-<img src="https://github.com/user-attachments/assets/da437ee9-816c-4d35-be74-0f26ab45cff8" width="200">
-
-_Positioned Layout (Relative Absolute, Sticky, Fixed, Anchor_
-
+<img src="https://github.com/user-attachments/assets/da437ee9-816c-4d35-be74-0f26ab45cff8" width="300"> _Positioned Layout (Relative Absolute, Sticky, Fixed, Anchor_
 <br>
-<img src="https://github.com/user-attachments/assets/ae0dd14e-908d-4af7-912b-ec610b9a0b38" width="200">
-
-_Float Layout_
-
+<img src="https://github.com/user-attachments/assets/ae0dd14e-908d-4af7-912b-ec610b9a0b38" width="300"> _Float Layout_
 <br>
-<img src="https://github.com/user-attachments/assets/1fb92c2d-4a3f-4223-9ae6-cfb1a70e5ba8" width="200">
-
-_Multi-column Layout (=> Masonry Layout)_
-
+<img src="https://github.com/user-attachments/assets/ab47c4d6-4ad6-4626-95a1-d9d1902d1bd3" width="300"> _Multi-column Layout (=> Masonry Layout)_
 <br>
-<img src="https://github.com/user-attachments/assets/ab47c4d6-4ad6-4626-95a1-d9d1902d1bd3" width="200">
+<img src="https://github.com/user-attachments/assets/1fb92c2d-4a3f-4223-9ae6-cfb1a70e5ba8" width="300"> _Table Layout_
 
-_Table Layout_
+## Di 30 sep
+### 4e CSS Challenge: Flexbox
+
+<li><a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_flexbox.md">4e CSS Challenge, Flexbox, met oefeningen voor het leren en begrijpen van het "Flex" element in CSS</a></li>
+
+Aantekeningen van verschillende layouts met `display: flex`
+
+<img src="https://github.com/user-attachments/assets/1fb92c2d-4a3f-4223-9ae6-cfb1a70e5ba8" width="300">
+
+
 
 
 
