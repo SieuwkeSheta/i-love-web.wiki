@@ -45,8 +45,73 @@ background-position:center;
 
 _Sitemap Ad Connect 25.09.2025_
 
+Verschillende soorten schetsen:
+- LoFi (low fidelity, schematische snelle schets voor verschillende layouts/ ideeën)
+- HiFi (high fidelity, meer details en kleuren)
+- Wireframe (een schematische tekening van een pagina, met belangrijke onderdelen/ wat de interactieve elementen zijn)
+- Wireflow (een aantal schermen van een interactie. Het is nuttig om uit te denken wat een gebruiker te zien krijgt als die iets op een pagina doet)
+- Breakdownschets (een Wireframe of Wireflow met annotaties voor de HTML, CSS en/of JS)
+- Prototype in Figma (een interactief design van het ontwerp)
+
 ## Do 25 sep
 
 ## Vrij 36 sep
 ### Code/design review Prototype en HTML
+<li><a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/code-design-review-prototype-en-html.md">Uitleg voor de code-design review</a></li>
+<br>
+Feedback gegeven aan medestudenten, samen met Lynn:
+<li><a href="https://github.com/MaartentePoele/the-client-website/issues/8">Feedback op Maarten zijn HTML-code</a></li>
+<li><a href="https://github.com/JasinAhmed/Sprint-02---The-Client/issues/2#issuecomment-3337365072">Feedback op Jasin zijn HTML-code en Figma ontwerp</a></li>
+<br>
+Feedback gekregen van medestudenten en een docent:
+<li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/2">Link naar issue 'Prototype naar HTML'</a></li>
+<li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/4#issuecomment-3350299665">Feedback van Krijn op mijn Figma wireframe, wireflow, breakdownschets en prototype</a></li>
+<li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/9">Feedback van Julia op mijn HTML-code</a></li>
+<li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/2#issuecomment-3355631923">Feedback van Dylan op mijn HTML-code</a></li>
+
+## Ma 29 sep
+### Layout in CSS
+
+<a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/layout-in-css.md">Uitleg over verschillende soorten layout in CSS</a>
+
+<img src="https://github.com/user-attachments/assets/d4c40f57-3b53-46ad-9847-e2c329d588e9" width="200">
+
+_Grid Layout_
+
+<br>
+<img src="https://github.com/user-attachments/assets/ef5bb322-9a21-4c35-a768-d8d90c284932" width="200">
+
+_Flexible Box Layout (Flexbox)_
+
+<br>
+<img src="https://github.com/user-attachments/assets/da437ee9-816c-4d35-be74-0f26ab45cff8" width="200">
+
+_Positioned Layout (Relative Absolute, Sticky, Fixed, Anchor_
+
+<br>
+<img src="https://github.com/user-attachments/assets/ae0dd14e-908d-4af7-912b-ec610b9a0b38" width="200">
+
+_Float Layout_
+
+<br>
+<img src="https://github.com/user-attachments/assets/1fb92c2d-4a3f-4223-9ae6-cfb1a70e5ba8" width="200">
+
+_Multi-column Layout (=> Masonry Layout)_
+
+<br>
+<img src="https://github.com/user-attachments/assets/ab47c4d6-4ad6-4626-95a1-d9d1902d1bd3" width="200">
+
+_Table Layout_
+
+
+
+
+
+
+
+
+
+
+
+
 
