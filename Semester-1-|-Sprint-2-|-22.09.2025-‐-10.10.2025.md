@@ -98,13 +98,42 @@ Default layout van elk element is 'Flow Layout'.
 ### 4e CSS Challenge: Flexbox
 
 <li><a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_flexbox.md">4e CSS Challenge, Flexbox, met oefeningen voor het leren en begrijpen van het "Flex" element in CSS</a></li>
+<br>
+<li>Aantekeningen van verschillende layouts met `display: flex`:</li>
 
-Aantekeningen van verschillende layouts met `display: flex`
+<img src="https://github.com/user-attachments/assets/f61f64f2-d541-4d7e-a169-1084e064527f" width="300">
+<img src="https://github.com/user-attachments/assets/0e6ab0c2-153e-4b61-bbaf-a36db2e03ccc" width="300">
 
-<img src="https://github.com/user-attachments/assets/1fb92c2d-4a3f-4223-9ae6-cfb1a70e5ba8" width="300">
+## Wo 1 okt
+### Breakpoints en Media queries - Leesbare tekst
 
+<li><a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/breakpoints-en-media-queries.md">Uitleg over goed leesbare teksten en 'mobile-first'</a></li>
+<br>
 
+> Start with the small screen first, then expand until it looks like shit. Time for a breakpoint!
 
+— Stephen Hay, _Responsive Design Workflow_
+
+Basisregels voor goed leesbare teksten:
+- Tekst is minimaal 16px groot | `font-size`
+- De regelafstand van langere teksten is 1.4 (140%) | `line-height`
+- De optimale lengte van de regels is 10–12 woorden | `max-width`
+<br>
+
+Vuistregels om Media queries sompel te houden in code:
+- Gebruik _Mobile First_ principe, te zien aan de `min-width` media query.
+- Gebruik CSS Nesting voor media queries, waardoor we de `body` selector niet hoeven te herhalen.
+
+> Door Mobile First te werken, werk je met _Progressive Enhancement_, een belangrijk principe van het Web: je begint simpel op kleine schermen, en maakt het steeds complexer op schermen en browsers die meer aan kunnen.
+
+## Do 2 okt
+
+## Vrij 2 okt
+### Code/Design Review Layout in CSS
+
+<a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/code-design-review-layout-in-css.md">Uitleg over het geven van feedback op de Layouts in CSS</a>
+
+## Ma 6 okt
 
 
 
