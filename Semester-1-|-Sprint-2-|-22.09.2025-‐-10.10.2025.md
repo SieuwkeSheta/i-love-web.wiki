@@ -69,6 +69,8 @@ Feedback gekregen van medestudenten en een docent:
 <li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/9">Feedback van Julia op mijn HTML-code</a></li>
 <li><a href="https://github.com/SieuwkeSheta/the-client-website/issues/2#issuecomment-3355631923">Feedback van Dylan op mijn HTML-code</a></li>
 
+***
+
 ## Ma 29 sep
 ### Layout in CSS
 
@@ -133,11 +135,123 @@ Vuistregels om Media queries sompel te houden in code:
 
 <a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/code-design-review-layout-in-css.md">Uitleg over het geven van feedback op de Layouts in CSS</a>
 
+**Interessante links**
+
+<li><a href="https://developer.mozilla.org/en-US/docs/Glossary/Layout_mode">Layout mode MDN</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout">CSS layout MDN</a></li>
+
+***
+
 ## Ma 6 okt
+### Code Conventies
+
+<a href="https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md">Uitleg over hoe je HTML en CSS overzichtelijk houd</a>
+
+<br>
+3 code conventies:
+
+- **Geef je HTML ademruimte**: 
+_HTML heeft witruimte nodig, begin block-level elementen op een nieuwe regel, en laat inline-level elementen doorlopen op dezelfde regel._
+
+Voorbeeld:
+```HTML
+<body>
 
 
+    <header>
+        <!-- Menubalk met doelgroep wisselaar, taal switcher en website navigatie -->
+        <!-- Eerste navigatiebalk -->
+        <nav class="audience-and-language">
+            <!-- Link naar home-pagina, is de studenten doelgroep -->
+            <a href="index.html">Studenten</a>
+            <!-- link naar professionele doelgroep gedeelte van website -->
+            <a href="professionals.html">Professionals</a>
+            <!-- Taal switcher -->
+            <a href="" class="dutch">NL</a>
+            <a href="" class="english">EN</a>
+        </nav>
 
 
+            <!-- Tweede navigatiebalk -->
+        <nav class="navigation">
+            <!-- Navigatie menu naar andere pagina's op de website -->
+            <ul>
+                <li><a href="#">Wat is een Ad</a></li>
+                <li class="drop-down"><a href="#">Doorstroom</a></li>
+                <li><a href="#">Ad Talent Award</a></li>
+                <li><a href="#">Nieuws</a></li>
+                <li><a href="#">Evenementen</a></li>
+            </ul>
+            <!-- Hamburger menu voor telefoon's en tablets-->
+            <a href="#" class="ham-menu"><img src="assets/hamburger-menu.png" alt="hamburger-menu" height="100"></a>
+            <!-- Logo die naar home-pagina linkt -->
+            <a href="index.html" class="logo"><img src="assets/logo.png" alt="logo" height="100"></a>
+            <!-- Zoekbalk icoon -->
+            <a href="#" class="search-icon"><img src="assets/search-icon.png" alt="search-icon" height="100"></a>
+        </nav>
+        
+    </header>
+```
+
+- **Schrijf je CSS selectors in dezelfde volgorde als de HTML**:
+_Zet je code op van generiek naar specifieker._
+
+Voorbeeld:
+
+```CSS
+h2 {
+    font-size: 2.3em;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.5em;
+}
+
+ul {
+    /* Zorgt dat de puntjes vóór het list-element niet zichtbaar zijn */
+    list-style: none;
+}
+
+/* Eerste navigatiebalk */
+.audience-and-language {
+    display: flex;
+    gap: 0.5em;
+    padding: 0.5em;
+    border-bottom: 1px solid black;
+    
+}   
+
+.audience-and-language a:nth-of-type(3) {
+    margin-left: auto;
+}
+```
+
+- **Nest je media queries**:
+_Zorg dat je per onderdeel (component) op je pagina afzonderlijk nadenkt over hoe deze responsive werkt._
+
+Voorbeeld:
+
+```CSS
+h1 {
+    font-size: 3em;
+    text-align: center;
+
+    @media (min-width: 768px) {
+        font-size: 3.5em;
+    }
+
+    @media (min-width: 992px) {
+        font-size: 4em;
+    }
+
+    @media (min-width: 1200px) {
+        font-size: 4.5em;
+    }
+}
+```
+
+**Refactoren** is het herschrijven van je eigen code aan de hand van de bovenstaande 'code conventies'.
 
 
 
