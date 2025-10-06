@@ -3,8 +3,9 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/visitekaartje-ontwerpen-maken-en-online-publiceren.md">Forken en Downloaden van de leertaak, Repository bijwerken en Online publiceren</a></li>
 <li>Schetsen van online visitekaartje <img src="./assets/1e schets visitekaartje.jpg" alt=""></li>
 <br>
+
 **Interessante links:**
-               
+            
 <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website">Beginnen met een website</a></li>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML">Beginnen met HTML</a></li>
 <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements">Overzicht HTML Elementen</a></li>
@@ -19,6 +20,7 @@
 ### Begin in CSS selectoren - Bentoboxen
 <li>College 'Talk over webtechnologie' - Algemene kennis over HTML, CSS en JS</li>
 <br>
+
 **Workshop CSS**
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/css-basics-properties-en-selectors.md">Elementen inspecteren via Devtools(Elements) op verschillende sites</a></li>
 <li><a href="https://polypane.app/">Andere browser die ontwerpen makkelijker maakt</a></li>
@@ -32,6 +34,7 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-profile-card/blob/main/docs/breakdown-schets.md">leren breakdown schets, basis structuur van HTML schetsen over de schets van maandag</a></li>
 <li>Een breakdown bij mijn schets gemaakt - <img src="./assets/2e schets visitekaartje.jpg" alt=""></li>
 <br>
+
 **Interessante links:**
 <li><a href="https://codepen.io/SieuwkeSheta">Real time code testen</a></li>
 <li><a href="https://css-tricks.com/snippets/css/complete-guide-grid/#aa-grid-properties">CSS tricks voor 'Grid'</a></li>
@@ -50,6 +53,7 @@
 <br><a href="https://github.com/SieuwkeSheta/your-tribe-profile-card/commits/main/">https://github.com/SieuwkeSheta/your-tribe-profile-card/commits/main/</a></li>
 <li><a href="https://validator.w3.org/nu/">HTML checker</a></li>
 <br>
+
 **Interessante links:**
 
 <li><a href="https://colorhunt.co/">Color pallet picker</a></li>
@@ -111,6 +115,7 @@ Joshua Porter legt verschillende redenen uit voor het gebruiken van een visuele 
 ### 2e CSS Challenge: Transform & Transition
 <a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_transform.md">2e CSS Challenge, Transform & Transition, met oefeningen voor het leren en begrijpen van de "Transform" en "Transition" elementen in CSS</a>
 <br>
+
 **interessante codes:**
 
 ```CSS
