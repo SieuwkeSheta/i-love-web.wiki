@@ -256,7 +256,7 @@ h1 {
 ## Di 7 okt
 ### 5e CSS Challenge: Position
 
-<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_gradients.md">4e CSS Challenge, Positions, met oefeningen voor het leren en begrijpen van de "Position" elementen in CSS</a>
+<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_position.md">4e CSS Challenge, Positions, met oefeningen voor het leren en begrijpen van de "Position" elementen in CSS</a>
 
 Verschillende soorten positions
 - Static <-- Default position, ook wel flow lay-out
