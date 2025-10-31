@@ -254,7 +254,7 @@ h1 {
 **Refactoren** is het herschrijven van je eigen code aan de hand van de bovenstaande 'code conventies'.
 
 ## Di 7 okt
-### 4e CSS Challenge: Position
+### 5e CSS Challenge: Position
 
 <a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_gradients.md">4e CSS Challenge, Positions, met oefeningen voor het leren en begrijpen van de "Position" elementen in CSS</a>
 
