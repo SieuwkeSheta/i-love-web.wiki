@@ -92,7 +92,7 @@ color: oklch(0.6426 0.2426 25.67 / .5) <-- Luminance Chrome Hue / Alpha
 ```
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e0782de2-8ec1-4b36-b65f-9d7c523fc46c" />
 
-### Gradients met een andere gamut
+#### Gradients met een andere gamut
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/ba466ccd-4f71-49c0-b142-aecc34e14863" />
 
 ```CSS
@@ -111,7 +111,7 @@ linear-gradient(
 );
 ```
 
-### Light- & Darkmode en Custom properties
+#### Light- & Darkmode en Custom properties
 
 [Link naar uitleg over Light & Dark-mode](https://github.com/fdnd-task/css-challenges/blob/main/docs/pres/FDND-CSSchallenge6-lightdark-intro.pdf)
 
