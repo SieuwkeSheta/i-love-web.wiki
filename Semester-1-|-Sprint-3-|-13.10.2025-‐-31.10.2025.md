@@ -34,6 +34,7 @@ Voorbeelden van 'moeilijke' WCAG richtlijnen:
 
 **Alpha = Transparantie**
 
+#### Verschillende kleur-codes
 Verschillende manieren om kleur in code te verwerken:
 
 - RGB
