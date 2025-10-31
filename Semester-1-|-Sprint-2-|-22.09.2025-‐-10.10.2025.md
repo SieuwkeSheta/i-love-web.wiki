@@ -253,6 +253,101 @@ h1 {
 
 **Refactoren** is het herschrijven van je eigen code aan de hand van de bovenstaande 'code conventies'.
 
+## Di 7 okt
+### 4e CSS Challenge: Position
+
+<a href="https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_gradients.md">4e CSS Challenge, Positions, met oefeningen voor het leren en begrijpen van de "Position" elementen in CSS</a>
+
+Verschillende soorten positions
+- Static <-- Default position, ook wel flow lay-out
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3ccb326b-56a1-4340-a0ed-a8ed83428df3" />
+
+- Relative <-- Is out-dated. Liever gebruik je `translate:` om het element te verplaatsen in de flow. Wordt wel gebruikt als basis om child-elementen te positioneren
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3057bde3-36ed-45e0-8ace-c38409bc2c60" />
+
+- Absolute <-- Element verliest plek uit de flow. Parent moet andere position zijn `static`, vaak `relative`
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/d15bfc37-44d2-4d86-8801-995c5de4ee60" />
+
+Voorbeeld:
+```CSS
+Parent-element {
+   position: relative;
+   
+   Child-element {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      ^
+      inset: 0 0 0 0; <-- boven rechts onder links
+        of
+      inset: 0;
+}
+```
+- Fixed <-- Element verliest plek uit de flow. Element blijft op vaste plek staan als de gebruiker scrollt. Element krijgt breedte van content
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/86e8e14f-1d14-4c14-9afa-c37972968717" />
+
+- Sticky <-- Element behoudt plek in de flow. Als element uit beeld schuift, blijft het plakken aan de rand (tot parent uit beeld verdwijnd)
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/a0e2d958-02cf-4b91-b91b-08a67256dae0" />
+
+### Backdrop-filter
+
+Als een element gedeeltelijk transparant is, kun je het element er onder een grafische aanpassing geven
+```CSS
+.box {
+  background-color: rgb(255 255 255 / 30%);
+  backdrop-filter: blur(1px) sepia(90%);
+  
+  
+}
+```
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/c797799e-014f-4895-a76e-46af188bf02b" />
+
+## Wo 8 okt
+### Feedback vóór sprintreview opdrachtgever
+
+**Wat vond je van de feedback die je hebt ontvangen van de mentor? En welke feedback ga je verwerken vóór de sprint review?**
+
+Ik heb goede feedback ontvangen van de mentoren en medestudenten. 
+- Toepassen van kleuren in website
+- Duidelijker laten zien wat interactieve elementen zijn
+- Info Icon vervangen naar een pijl
+
+**Wat is jouw belangrijkste vraag voor de opdrachtgever die je wil stellen tijdens de sprint review?**
+
+Welke doelgroepen er op de website moeten komen.
+
+## Do 9 okt
+### Sprintreview opdrachtgever
+
+[Link gemaakte website](https://sieuwkesheta.github.io/the-client-website/)
+
+<img width="800" alt="all-devices-black" src="https://github.com/user-attachments/assets/449dc752-a7dd-42f6-a25b-b5c4f1deb29f" />
+
+_Mockup website_
+<br>
+
+Feedback Erwin van de Beer
+- [ ] Text onder "wat is een ad?"
+- [ ] 3 doelgroepen
+- [ ] Hogescholen in de footer
+- [ ] Logo links in header naast menu items
+- [ ] Zoekbalk in desktop als button
+- [ ] logo terug laten komen in footer
+- [ ] Meer plaatjes
+- [ ] professionals ad dag belangrijk
+
+**doelgroepen:**
+- studiekiezers
+- ad-studenten, alumni en werkgevers
+- professionals
+
+## Vrij 10 okt
+### Development Life Cycle - Sprint 2
+
+<img width="500" alt="development-life-cycle" src="https://github.com/user-attachments/assets/8dbdf10b-e3e1-4c77-b017-7842d73f831b" />
+
 
 
 
