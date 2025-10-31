@@ -146,7 +146,17 @@ h1 {
 ```
 
 ## Wo 15 okt
+### User Experience van HTML
 
+[Workshop use experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md)
+
+Verschillende (interactieve) HTML-elementen in een browser:
+
+- Links
+```HTML
+<a href="ux.html">UX van HTML</a> <-- 'href=""' Is voor het linken van url's
+<a href="ux.html">UX van HTML</a>
+```
 
 
 
