@@ -150,16 +150,114 @@ h1 {
 
 [Workshop use experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md)
 
+[Oefenen in 'I Love Web'](https://sieuwkesheta.github.io/i-love-web/ux.html)
+
 Verschillende (interactieve) HTML-elementen in een browser:
 
 - Links
 ```HTML
 <a href="ux.html">UX van HTML</a> <-- 'href=""' Is voor het linken van url's
-<a href="ux.html">UX van HTML</a>
+<a href="ux.html" download="Uxlogo">UX van HTML</a> <-- 'download=""' Download the content van de url's
+<a href="ux.html" target="_blank">UX van HTML</a> <-- 'target="_blank"' Laat url in nieuwe tab openen
 ```
 
+- Afbeeldingen
+```HTML
+<img src="">UX van HTML</a> <-- 'src=""' Linkt in welk bestand/ op welke website de foto staat die je wil gebruiken
+<img alt="UX van HTML">UX van HTML</a> <-- 'alt=""' Geeft een naam als de afbeelding niet te zien is
+```
+
+- Labels
+```HTML
+<li><label><input type="checkbox"> Cyd</label></li> <-- 'label' zorgt in dit voorbeeld dat je op het checkbox en de naam kan klikken om een 'x' te zetten
+```
+- Details
+Wordt gebruikt om accordeons te maken in HTML
+```HTML
+<details name="faq"> 
+  <summary>Moet ik al kunnen coderen?</summary> 
+  <p>Nee, je hebt helemaal geen voorkennis nodig om te beginnen aan deze opleiding, we kunnen je alles leren! Als je wel al voorkennis hebt, is dat alleen maar goed, dan kunnen we je helpen je skills te verbeteren en te verdiepen in de stof.</p>
+</details>
+```
+`<summary>` <-- staat de titel van de accordeon
+
+`<p>` <-- staat de tekst die openklapt
+
+- Popup
+```HTML
+<button popovertarget="popup">Open iets</button>
+
+<dialog popover id="popup">
+  <p>Dit staat in een popup/overlay/popover.</p>
+  <p>Leuk he.</p>
+  <button popovertarget="popup" popovertargetaction="hide">Sluit dit ding weer</button>
+</dialog>
+```
+Voorbeeld van code hierboven:
+Button (Open iets)
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/c806c78b-0e28-4484-9d1b-0a38f9a7bf1a" />
+
+Dialog met button (Sluit dit ding weer)
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/0a090f52-b0b5-46b6-a3a2-375db5ca470b" />
+
+## D0 16 okt
+
+## Vrij 17 okt
+### Code/design review
+
+Reviews die ik heb gehad:
+
+- [Code Design Review HTML - Tom & Jasin](https://github.com/SieuwkeSheta/all-human-accessible-website/issues/15)
+- [Figma Design Review - versie 4 - Recep](https://github.com/SieuwkeSheta/all-human-accessible-website/issues/13#issuecomment-3414623289)
+
+### We :heart: web - Vasilis van Gemert - Inclusive Design
+
+**Aantekeningen van college:**
+
+Toegankelijk is niet altijd prettig/ goed
+
+- Consider all context  --> Study situation
+- Priorities content --> Priorities identity
+- Be consistent --> Ignore conventions
+- Add value --> Add nonsens
+
+Voor illustraties: eerst leuke `[alt=""]`-attribuut voordat je een animatie maakt
+
+Moet navigatie altijd boven in de website?
+
+## Ma 20 okt t/m Vrij 24 okt - Herfstvakantie
+
+## Ma 27 okt
+### Kleur en contrast
+
+[Workshop kleur en contrast](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/kleur-contrast.md)
+
+- Kleur combinatie met een goed contrast: Donker op Licht
+
+Voorgrond kleur #000000 <-- Zwart
+
+Achtergrond kleur #FFFFFF <-- wit
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/7af4f5d0-46ca-4e81-8dcd-f4122ca9f031" />
+
+_Screenshot van de 'Colour Contrast Analyzer' app_
+
+<br>
+
+- Kleur combinatie geen goed contrast: Donker op Donker
+
+Voorgrond kleur #000000 <-- Zwart
+
+Achtergrond kleur <-- Donker rood
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/e5fec492-f512-40e6-9604-dd0dbe0f2b9b" />
+
+_Screenshot van de 'Colour Contrast Analyzer' app_
 
 
+- Aan welk WCAG level denk jij je te gaan houden? A, AA of AAA? Waarom?
+Aan level 'AA', want het is een contrast niveau dat voor de meeste gebruikers toegankelijk is. 
 
+## Di 28 okt
 
-
+## Wo 29 okt
