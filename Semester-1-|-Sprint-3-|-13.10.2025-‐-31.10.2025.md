@@ -210,7 +210,7 @@ Reviews die ik heb gehad:
 - [Code Design Review HTML - Tom & Jasin](https://github.com/SieuwkeSheta/all-human-accessible-website/issues/15)
 - [Figma Design Review - versie 4 - Recep](https://github.com/SieuwkeSheta/all-human-accessible-website/issues/13#issuecomment-3414623289)
 
-### We :heart: web - Vasilis van Gemert - Inclusive Design
+### We ❤️ web - Vasilis van Gemert - Inclusive Design
 
 **Aantekeningen van college:**
 
