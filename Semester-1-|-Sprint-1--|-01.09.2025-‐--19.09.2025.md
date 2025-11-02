@@ -92,6 +92,15 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/code-design-review-squadpage.md">Uitleg voor de code-design review via issues</a></li>
 <li><a href="https://github.com/MaartentePoele/your-tribe-squad-page/issues">Feedback van de Squad Page in via issues</a></li>
 
+### We ❤️ web - Tolga Doganer - Developer bij Funda en ex-student van FDND
+
+Aantekeningen van college:
+
+- Er zijn Figma extenties voor het maken van een mockup met verschillende devices
+- Toegankelijkheid is belangrijk
+- Voor stage: Check de tools die het bedrijf gebruikt en leer ze te gebruiken vóór je bij het bedrijf komt
+- Stages en banen kijken naar je Github
+
 ***
 
 ## Ma 15 sep
