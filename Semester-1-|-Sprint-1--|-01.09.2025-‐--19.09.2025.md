@@ -73,7 +73,11 @@
 <li><a href="https://github.com/fdnd-task/your-tribe-squad-page/blob/main/docs/team-canvas.md">1e CSS Challenge, Grid, met oefeningen voor het leren en begrijpen van het "Grid" element in CSS</a></li>
 <li><a href="https://css-generator.netlify.app/">CSS Generator voor het generen van "simpele" CSS elementen zoals Grid en Flex </a></li>
 <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model">Sanne heeft wat uitgelegd over de "Box Model" van CSS</a></li>
-<li>Begonnen aan het bouwen van de website.</li>
+
+<br>Aantekeningen:
+
+<img src="https://github.com/user-attachments/assets/be25d8fb-8f05-4a6d-b711-17a0d6fbda71" width="300">
+<img src="https://github.com/user-attachments/assets/687ef660-a26f-4ec4-b20a-df1949b1a0df" width="300">
 
 ## Wo 10 sep
 ### Begin responsive design - Media-query
