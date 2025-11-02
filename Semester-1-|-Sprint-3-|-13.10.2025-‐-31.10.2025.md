@@ -25,7 +25,7 @@ Voorbeelden van 'moeilijke' WCAG richtlijnen:
 [Link naar WCAG Audit test op website 'Kinderboerderij 't Brinkie'](https://github.com/SieuwkeSheta/wcag-audit/wiki/WCAG-Audit-test-%E2%80%90-Kinderboerderij-'t-Brinkie)
 
 ## Di 14 okt
-### CSS Challenge #6 Color
+### 6e CSS Challenge: Color
 [6e CSS Challenge, Color, met oefeningen voor het leren en begrijpen van de verschillende "Color" elementen in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_colors.md)
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/277624a9-11a3-4a68-a3d5-b8b1907a511a" />
