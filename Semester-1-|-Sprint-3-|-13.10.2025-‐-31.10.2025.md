@@ -225,7 +225,11 @@ Voor illustraties: eerst leuke `[alt=""]`-attribuut voordat je een animatie maak
 
 Moet navigatie altijd boven in de website?
 
+***
+
 ## Ma 20 okt t/m Vrij 24 okt - Herfstvakantie
+
+***
 
 ## Ma 27 okt
 ### Kleur en contrast
