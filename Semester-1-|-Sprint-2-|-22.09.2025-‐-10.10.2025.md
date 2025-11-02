@@ -319,7 +319,7 @@ Ik heb goede feedback ontvangen van de mentoren en medestudenten.
 Welke doelgroepen er op de website moeten komen.
 
 ## Do 9 okt
-### Sprintreview opdrachtgever
+### 1e Sprint Review opdrachtgever
 
 [Link gemaakte website](https://sieuwkesheta.github.io/the-client-website/)
 
