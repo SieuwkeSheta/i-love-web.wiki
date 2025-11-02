@@ -148,7 +148,7 @@ h1 {
 ## Wo 15 okt
 ### User Experience van HTML
 
-[Workshop use experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md)
+[Workshop user experience van HTML](https://github.com/fdnd-task/all-human-accessible-website/blob/main/docs/user-experience-van-html.md)
 
 [Oefenen in 'I Love Web'](https://sieuwkesheta.github.io/i-love-web/ux.html)
 
@@ -172,7 +172,7 @@ Verschillende (interactieve) HTML-elementen in een browser:
 <li><label><input type="checkbox"> Cyd</label></li> <-- 'label' zorgt in dit voorbeeld dat je op het checkbox en de naam kan klikken om een 'x' te zetten
 ```
 - Details
-Wordt gebruikt om accordeons te maken in HTML
+<br>Wordt gebruikt om accordeons te maken in HTML
 ```HTML
 <details name="faq"> 
   <summary>Moet ik al kunnen coderen?</summary> 
@@ -244,7 +244,7 @@ _Screenshot van de 'Colour Contrast Analyzer' app_
 
 <br>
 
-- Kleur combinatie geen goed contrast: Donker op Donker
+- Kleur combinatie met geen goed contrast: Donker op Donker
 
 Voorgrond kleur #000000 <-- Zwart
 
@@ -256,8 +256,46 @@ _Screenshot van de 'Colour Contrast Analyzer' app_
 
 
 - Aan welk WCAG level denk jij je te gaan houden? A, AA of AAA? Waarom?
-Aan level 'AA', want het is een contrast niveau dat voor de meeste gebruikers toegankelijk is. 
+<br>Aan level 'AA', want het is een contrast niveau dat voor de meeste gebruikers toegankelijk is. 
 
 ## Di 28 okt
 
 ## Wo 29 okt
+- Schrijf 1 ding dat je anders aan gaat pakken tijdens de komende Sprint Review:
+<br>Ik ga meer feedback geven aan medestudenten.
+
+- Beschrijf 3 dingen waar je feedback op wil van de opdrachtgever tijdens de Sprint Review:
+
+1. Of mijn nieuwe ontwerp van de sitemap een duidelijker beeld geeft van wat er op de website komen gaat.
+2. Wat ze vinden van de kleur en styling van mijn hamburgermenu.
+3. Wat ze vinden van mijn gebruik van plaatjes, dat was de feedback van vorige Sprint. (Meer plaatjes gebruiken)
+
+
+## Do 30 okt
+### 2e Sprint Review opdrachtgever
+
+[Link gemaakte website](https://sieuwkesheta.github.io/all-human-accessible-website/)
+
+<img width="800" alt="all-devices-black(2)" src="https://github.com/user-attachments/assets/ee8cd7ae-9188-4c58-ad79-207abd66a01c" />
+
+_Mockup website_
+<br>
+
+Feedback Erwin van de Beer en Mariëtte Muris
+- [ ] Dagelijks bestuur uit footer halen
+- [ ] Link 'Laatste nieuws' duidelijker maken dat het een link is
+- [ ] Lachende foto volledige pagina/ of weghalen
+- [ ] Hamburgermenu veranderen naar degene op originele website
+- [ ]  Nog steeds een 'call to action' toevoegen
+
+## Vrij 31 okt
+### Niveaumatrix FDND Semester 1 - Statische Web
+
+[Niveaumatrix website](https://niveaumatrix.fdnd.nl/)
+
+1. **Methodisch handelen:** Laat zien dat je aangeboden richtlijnen en manieren van werken volgt en die toepast op je eigen projecten.
+2. **Samenwerken:** Laat zien dat je in een team kunt werken en elkaar feedback kunt geven.
+3. **Communiceren:** Laat zien dat je met andere mensen kunt praten over je projecten in begrijpelijke taal. 
+4. **Probleemoplossend vermogen:** Laat zien dat je problemen in je projecten kunt vinden en aanpassen aan de hand van de aangeboden richtlijnen. 
+5. **Lerend vermogen:** Laat zien dat je nieuwe aangeboden informatie/ manieren van werken kunt toepassen op je projecten.
+
