@@ -184,3 +184,40 @@ Feedback die ik heb gegeven samen met mijn team:
 **Wat heb je gezien bij een ander team wat in de gezamenlijke styleguide opgenomen gaat worden?**
 - Uitleg waar de kleuren ongeveer gebruikt voor worden
 - Een button in de searchbar
+
+***
+
+## Ma 17 nov
+### Typografie en leesbaarheid
+[Uitleg over Typografie en leesbaarheid](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/typografie-en-leesbaarheid.md)
+
+#### Basis tips voor leesbare typografie:
+- Tekst minimaal `16px`
+- Tussen 10 en 12 woorden op een lijn <-- <ins>Niet langer</ins> dan `40em`
+- `line-height` op 1.4 / 140% <-- Op darkmode mogelijk grotere `line-height`
+- <ins>Gebruik geen</ins> `text-transform: uppercase`
+- Gebruik altijd een `text-align: left`
+
+#### Font-family (+ fallbacks) en lettertypes
+Met de property font-family kan je de browser 'vertellen' welke fonts je wilt gebruiken, via een <ins>font stack</ins>. 
+```CSS
+body {
+  font-family: 'Open Sans', Arial, sans-serif;
+}
+```
+>Eerst probeert de browser een extern font te gebruiken, `Open Sans`. Als dat font niet lukt, mag de browser een systeem-font gebruiken, `Arial`. Als dat font niet bestaat, dan mag de browser zelf een generiek `sans-serif` font gebruiken.
+
+Verschillende generieke fonts:
+- Serif fonts <-- (Schreef-letters) hebben kleine uitsteeksels aan de stokken en staarten
+- Sans-serif fonts <-- (Schreefloze-letters) hebben rechte lijnen zonder uitsteeksels
+- Monospace fonts <--Letters zijn allemaal even breed
+- Cursive fonts <-- Immiteert een menselijk handschrift
+- Fantasy fonts <-- Zijn decoratief en speels
+
+<img width="500"  alt="image" src="https://github.com/user-attachments/assets/578ec5e3-c0cd-467e-ba28-ba0a2dd5dad7" />
+
+#### CSS Units
+- Absolute length units (zijn niet geschikt voor het web): `px`, `cm` en `mm` 
+- Font-relative length units: `em`, `rem` en `ch`
+- Viewport relative units en Container units: `vw`, `cqw`, `dvw` en `vmax`
+
