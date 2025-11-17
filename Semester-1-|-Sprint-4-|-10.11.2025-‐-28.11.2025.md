@@ -119,8 +119,56 @@ italic bold
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/8efab6cf-caa1-4431-b8aa-1b512ea95376" />
 
 ## Wo 12 nov
+### CSS Strategieën
 
+[Uitleg over CSS Strategieën](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md#css-strategie)
 
+#### Custom Properties
+Custom Property hoort bij `Selectors`
+1. Global <-- root-element / html-element / body | op <ins>alle</ins> elementen | Goede naamgeving is belangrijk!
+2. Scoped <-- selectors | <ins>alleen</ins> binnen de selectie
+3. Fallback <-- default waarde indien custom property niet aanwezig is
+4. Aanpasbaar <-- Overschijven kan in een selectie en media queries 
 
+#### Css principes, Specifity 
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/06c147d3-6d24-4c89-a894-da8dfc0ae904" />
+
+[Uitleg over CSS Specifity](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/stylesheet.md#specificity)
+
+[CSS-tricks uitleg 'Specifity'](https://css-tricks.com/specifics-on-css-specificity/)
+
+Browsers berekenen welke style het belangrijkst is en wordt uitgevoerd.
+
+- En een inline-style krijgt een _weight_ van `1 0 0 0`.
+```HTML
+<h1 style="color:blue;">A Blue Heading</h1>
+```
+- Een ID selector krijgt een _weight_ `0 1 0 0`.
+```HTML
+<h1 id="color-blue">A Blue Heading</h1>
+```
+```CSS
+#color-blue {
+  color: blue;
+}
+```
+- Een class selector krijgt een _weight_ `0 0 1 0`.
+```HTML
+<h1 class="color-blue">A Blue Heading</h1>
+```
+```CSS
+.color-blue {
+  color: blue;
+}
+```
+- Een element selector is het minst specifiek en krijgt een _weight_ van `0 0 0 1`.
+```HTML
+<h1>A Blue Heading</h1>
+```
+```CSS
+h1 {
+  color: blue;
+}
+```
 
  
