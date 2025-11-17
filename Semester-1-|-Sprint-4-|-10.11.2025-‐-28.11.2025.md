@@ -171,4 +171,16 @@ h1 {
 }
 ```
 
- 
+## Do 13 nov
+
+## Vrij 14 nov
+### Code/Design Review Stylesheet
+[Uitleg over Stylesheet code/design review](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/code-design-review-stylesheet.md)
+
+Feedback die ik heb gegeven samen met mijn team:
+- [De Buurtcampus, klas 1J](https://github.com/toasterbath0758/look-and-feel-styleguide-BCK/issues/9#issuecomment-3531862781)
+- [Embassy of the Free Mind, klas 1I](https://github.com/Kayleighhhhh/look-and-feel-styleguide/issues/8)
+
+**Wat heb je gezien bij een ander team wat in de gezamenlijke styleguide opgenomen gaat worden?**
+- Uitleg waar de kleuren ongeveer gebruikt voor worden
+- Een button in de searchbar
