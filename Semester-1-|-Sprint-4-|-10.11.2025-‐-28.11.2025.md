@@ -221,6 +221,15 @@ Verschillende generieke fonts:
 - Font-relative length units: `em`, `rem` en `ch`
 - Viewport relative units en Container units: `vw`, `cqw`, `dvw` en `vmax`
 
+## Di 18 nov
+### 8e CSS Challenge: States van buttons, controls en co (Formulier elementen)
+[8e CSS Challenge, States van buttons, controls en co, met oefeningen voor het leren en begrijpen van verschillende "States" van buttons en formulier-elementen in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_states.md)
+
+#### States van buttons, links, input
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b11aeca9-12ec-4d26-86fa-885dc1f205ce" />
+
+
 ***
 
 ## Vrij 28 nov
