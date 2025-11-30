@@ -273,10 +273,112 @@ Reviews die ik heb gegeven samen met mijn team:
 - [Code review Jamie](https://github.com/JamieVos991/look-and-feel-corporate-identity/issues/7)
 - [Design review Jamie](https://github.com/JamieVos991/look-and-feel-corporate-identity/issues/8)
 
-### We ❤️ Web - Trystian Offerman - Werken met Styleguides, Design Systems en Componenten
+### We ❤️ Web - Trystian Offerman (van Decathlon) - Werken met Styleguides, Design Systems en Componenten
 
+**Decathlon Digital** - Voor het bijhouden van de design systems
+
+Upper funnel:
+- Home
+- Search
+
+Lower funnel:
+- Basket
+- Checkout
+- Login
+
+Gebruikte interface frameworks:
+- Next.js --> SEO (Server-side rendering)
+- React
+- Ts
+
+_Liever zo min mogelijk frameworks_
+
+Waarom een 'Design System'?
+Consistent, efficiënt, schaalbaar, verbeterde samenwerking, toegankelijkheid en onboarding training wordt makkelijker
+> Code standaard om overal dezelfde styling te hebben
 
 ***
+
+## Ma 24 nov
+### Layout en compositie - Gestalt principes
+[Uitleg over Gestalt principes toepassen in je ontwerp](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/layout-en-compositie.md)
+
+
+
+#### Law of Common Region
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b4f64b0c-f9b5-4541-82c4-c8ff37d99032" />
+
+_Law of Common Region, de wet van een gedeelde area met duidelijke grenzen_
+
+[Gebruik van wet in ontwerp](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity/issues/19)
+
+Uiting:
+- Gebruik van borders
+- Gebruik van achtergrondkleur
+
+Bronnen:
+- [lawsofux.com/law-of-common-region](https://lawsofux.com/law-of-common-region/)
+- [The Principle of Common Region: Containers Create Groupings, by Aurora Harley](https://www.nngroup.com/articles/common-region/)
+
+#### Law of Proximity
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/aac46e8b-ad64-4794-bc42-e6946f8a8c38" />
+
+_Law of Proximity, de wet van de nabijheid_
+
+[Gebruik van wet in ontwerp](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity/issues/20)
+
+Uiting: 
+- Elementen bij elkaar zetten
+
+Bronnen:
+- [lawsofux.com/law-of-proximity](https://lawsofux.com/law-of-proximity/)
+- [Proximity Principle in Visual Design, by Aurora Harley](https://www.nngroup.com/articles/gestalt-proximity/)
+
+#### Law of Similarity
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/6f262667-9f7c-4e73-bccd-79584cd35591" />
+
+_Law of Similarity, de wet van gelijkheid_
+
+[Gebruik van wet in ontwerp](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity/issues/21)
+
+Uiting:
+- Kleur, vorm, maten, oriëntatie en beweging laten zien dat elementen bij elkaar horen en dezelfde functionaliteit hebben
+
+Bronnen:
+- [lawsofux.com/law-of-similarity](https://lawsofux.com/law-of-similarity/)
+- [Similarity Principle in Visual Design, by Aurora Harley](https://www.nngroup.com/articles/gestalt-similarity/)
+
+## Di 25 nov
+
+## Wo 26 nov
+
+## Do 27 nov
+### 3e Sprint Review opdrachtgever
+[Link gemaakte website](https://sieuwkesheta.github.io/look-and-feel-corporate-identity/)
+
+<img width="1000"  alt="all-devices-black(3)" src="https://github.com/user-attachments/assets/d69af6f0-9d82-4a60-98a5-3c4d3fa8ecc1" />
+
+_Mockup website_
+
+<img width="200" alt="519629176-ea97a4bf-42b6-4b6b-9510-2188c582228c" src="https://github.com/user-attachments/assets/6c42a2d2-2328-4917-bb51-c721a7de3cf8" />
+<img width="400" alt="519629382-3b4aa9e5-3760-4b43-ba6c-4eebae862d4e" src="https://github.com/user-attachments/assets/d08e6cc7-7f77-4974-a203-10285e0b2fa8" />
+
+_Screenshots ontwerp in [figma](https://www.figma.com/design/awgVIMDFkdBZeVqqSh3JJN/Moodboard-Ad-Connect-13-11?node-id=0-1&t=PoMFfyNb736p9Bt2-1)_
+
+
+
+Feedback Erwin van de Beer en Mariëtte Muris
+- [ ] Contactformulier is aan elkaar (typ fout)
+- [ ] Icon 'briefcase' te dikke outline
+- [ ] Laatste nieuws items beter uitlijnen (mogelijk `margin-top: auto`) + Foto's allemaal gelijk maken
+- [ ] Meer ruimte tussen logo's 'deelnemende hogescholen'
+- [ ] 'Welkom op overlegplatform associatedegree' 
+- [ ] Logo in footer extra kleur bolletje
+- [ ] Nadenken over wat er in de footer gezet kan worden
+- [ ] Contact formulier kleiner: naam, email en beschrijving
+
+
+
 
 ## Vrij 28 nov
 ### Retrospect sprint 4
