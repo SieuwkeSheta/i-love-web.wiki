@@ -253,7 +253,7 @@ Form, fieldsets en legends
 [Uitleg over formulier opmaak](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/formulieren.md)
 
 [Voorbeelden van input elementen in mijn 'I love Web' aan de hand van vragen](https://sieuwkesheta.github.io/i-love-web/form-types-and-attributes.html)
-Rode vragen zijn nog niet af!
+
 
 ## Do 20 nov
 
