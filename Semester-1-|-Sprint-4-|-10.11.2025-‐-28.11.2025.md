@@ -177,6 +177,10 @@ h1 {
 ### Code/Design Review Stylesheet
 [Uitleg over Stylesheet code/design review](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/code-design-review-stylesheet.md)
 
+Feedback die ik heb gekregen samen met mijn team:
+- [Code en Design review Stylesheet - Isaac, mohamed & Emre](https://github.com/JamieVos991/look-and-feel-styleguide/issues/3)
+- [Code en Design review Stylesheet - Alisa](https://github.com/JamieVos991/look-and-feel-styleguide/issues/10)
+
 Feedback die ik heb gegeven samen met mijn team:
 - [De Buurtcampus, klas 1J](https://github.com/toasterbath0758/look-and-feel-styleguide-BCK/issues/9#issuecomment-3531862781)
 - [Embassy of the Free Mind, klas 1I](https://github.com/Kayleighhhhh/look-and-feel-styleguide/issues/8)
@@ -225,9 +229,51 @@ Verschillende generieke fonts:
 ### 8e CSS Challenge: States van buttons, controls en co (Formulier elementen)
 [8e CSS Challenge, States van buttons, controls en co, met oefeningen voor het leren en begrijpen van verschillende "States" van buttons en formulier-elementen in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_states.md)
 
-#### States van buttons, links, input
+#### States van buttons, links, inputs, checkboxes & radio buttons, ranges, selects en formfields
+[Uitleg over meerdere soorten states](https://github.com/fdnd-task/css-challenges/blob/main/docs/pres/FDND-CSSchallenge8-States-intro.pdf)
+
+Buttons
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b11aeca9-12ec-4d26-86fa-885dc1f205ce" />
+
+Links
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/392acb66-5eaf-4bfe-9cb3-89a7827534b8" />
+
+Inputs
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/93f9c989-db89-4528-984b-61c92fb25cc7" />
+
+Form, fieldsets en legends
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0b86b31b-53fd-4a99-a940-3463c3fd66c5" />
+
+## Wo 19 nov
+### Formulier opmaak
+[Uitleg over formulier opmaak](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/formulieren.md)
+
+[Voorbeelden van input elementen in mijn 'I love Web' aan de hand van vragen](https://sieuwkesheta.github.io/i-love-web/form-types-and-attributes.html)
+Rode vragen zijn nog niet af!
+
+## Do 20 nov
+
+## Vrij 21 nov
+### Code/Design Review - Huisstijl toepassen
+[Uitleg over de code en design review](https://github.com/fdnd-task/look-and-feel-corporate-identity/blob/main/docs/code-design-review-huisstijl-toepassen.md)
+
+Reviews die ik heb gehad:
+- [Code review](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity/issues/14)
+- [Design review](https://github.com/SieuwkeSheta/look-and-feel-corporate-identity/issues/15)
+
+Reviews die ik heb gegeven samen met mijn team:
+- [Code review Bronx](https://github.com/bronxpostma13/look-and-feel-corporate-identity/issues/1#issuecomment-3562135876)
+- [Design review Bronx](https://github.com/bronxpostma13/look-and-feel-corporate-identity/issues/2)
+- [Code review Lynn](https://github.com/lynnvdbo/look-and-feel-corporate-identity/issues/12)
+- [Design review Lynn](https://github.com/lynnvdbo/look-and-feel-corporate-identity/issues/13)
+- [Code review Jamie](https://github.com/JamieVos991/look-and-feel-corporate-identity/issues/7)
+- [Design review Jamie](https://github.com/JamieVos991/look-and-feel-corporate-identity/issues/8)
+
+### We ❤️ Web - Trystian Offerman - Werken met Styleguides, Design Systems en Componenten
 
 
 ***
