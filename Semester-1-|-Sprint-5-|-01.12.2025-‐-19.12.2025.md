@@ -141,3 +141,4 @@ button.addEventListener('click', function() {
 ```
 ## Do 4 dec
 
+## Vrij 5 dec
