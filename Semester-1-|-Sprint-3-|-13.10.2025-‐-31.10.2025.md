@@ -227,7 +227,7 @@ Moet navigatie altijd boven in de website?
 
 ***
 
-## Ma 20 okt t/m Vrij 24 okt - Herfstvakantie
+## 🍁Ma 20 okt t/m Vrij 24 okt - Herfstvakantie🍁
 
 ***
 
