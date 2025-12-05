@@ -142,3 +142,15 @@ button.addEventListener('click', function() {
 ## Do 4 dec
 
 ## Vrij 5 dec
+### Code/Design review Programming User Interacion
+[Uitleg over Code/Design review Programming User Interacion](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/code-design-review-programming-user-interaction.md)
+
+Feedback die ik heb gekregen:
+- [Gebruik const ipv let JS - Branco](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website/issues/16)
+- [Code/Design review Programming User Interacion - Heba en Ke](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website/issues/17)
+
+Feedback die ik heb gegeven samen met Kayleigh:
+- []()
+- []()
+- []()
+- []()
