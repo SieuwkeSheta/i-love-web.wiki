@@ -150,7 +150,66 @@ Feedback die ik heb gekregen:
 - [Code/Design review Programming User Interacion - Heba en Ke](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website/issues/17)
 
 Feedback die ik heb gegeven samen met Kayleigh:
-- []()
-- []()
-- []()
-- []()
+- [Code Programming User Interacion](https://github.com/mohamedelib/fix-the-flow-interactive-website/issues/16) en [Design Programming User Interacion](https://github.com/mohamedelib/fix-the-flow-interactive-website/issues/17) review - Mohamed
+- [Code Programming User Interacion](https://github.com/hebaahx/fix-the-flow-interactive-website/issues/11) en [Design Programming User Interacion](https://github.com/hebaahx/fix-the-flow-interactive-website/issues/12) review - Heba
+- [Code Programming User Interacion](https://github.com/KeBiemen/fix-the-flow-interactive-website/issues/11) en [Design Programming User Interacion](https://github.com/KeBiemen/fix-the-flow-interactive-website/issues/12) review - Ke
+- [Code Programming User Interacion](https://github.com/meemo99/fix-the-flow-interactive-website/issues/12) en [Design Programming User Interacion](https://github.com/meemo99/fix-the-flow-interactive-website/issues/13) review - Oumaima
+- [Code Programming User Interacion](https://github.com/Mouaad020/fix-the-flow-interactive-website/issues/18) en [Design Programming User Interacion](https://github.com/Mouaad020/fix-the-flow-interactive-website/issues/19) review - Mouad
+
+***
+
+## Ma 8 dec
+### User interface events
+
+- [Uitleg over User Interface events](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/user-interface-events.md)
+- [Deeltaak UI events](https://github.com/fdnd-task/ui-events/blob/main/docs/INSTRUCTIONS.md)
+
+>Op websites zijn veel verschillende vormen van interactie met gebruikers mogelijk. Deze worden User Interface Events (UI Events) genoemd. Als frontender wordt je geacht deze events te beheersen, en goede feedback te geven.
+
+- [Live website UI events](https://sieuwkesheta.github.io/ui-events/)
+- [Figma wireflow's en breakdown schetsen](https://www.figma.com/design/8iBzJs149BulqsSIb5iyZg/UI-Events---interacties?node-id=0-1&p=f&t=mNbyaAk6MLBmkoac-0)
+- [Issues behorende bij de UI events](https://github.com/SieuwkeSheta/ui-events/issues)
+
+**Bronnen:**
+- [Mouse Events in Javascript @ Kirupa](https://www.kirupa.com/html5/mouse_events_in_javascript.htm)
+- [Element: mouseover event @MDN](https://developer.mozilla.org/en-US/docs/Web/API/Element/mouseover_event)
+- [Working with the Keyboard @ Kirupa](https://www.kirupa.com/html5/keyboard_events_in_javascript.htm)
+- [KeyboardEvent: key property @MDN](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key)
+
+## Di 9 dec
+### 10e CSS Challenge: :has()
+[10e CSS Challenge, :has(), met oefeningen voor het leren en begrijpen van ":has()" in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_has.md)
+
+Basis:
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/fbea8e21-c0a8-4d97-96d6-4d2ae0d966ae" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/0153674a-5665-4230-9fa6-4072f82f4f99" />
+
+
+Child-selector met status:
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/2becbc94-7116-48eb-b968-c7ddef682fed" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/8bdd35f3-5674-4174-9fa8-d7395cc5fe20" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/03196aa2-0186-4707-b9fc-b03cd2259717" />
+
+Extra's:
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/07d06092-fee7-4b4d-aa6c-7cf5d8bfdbd9" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/d5979f62-b53d-44b3-a563-cc86e7445531" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/51c0fe0b-8970-4f2c-9e1c-101106f12593" />
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/7691a1d3-f353-4ded-95a9-c42a01fc2618" />
+
+## Wo 10 dec
+### Forms en states met JS
+
+[Uitleg over Forms en states met JS](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/form-states.md)
+
+
+
+
