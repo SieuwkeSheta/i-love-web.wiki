@@ -211,5 +211,9 @@ Extra's:
 [Uitleg over Forms en states met JS](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/form-states.md)
 
 
+## Vrij 12 dec
+### We ❤️ Web - Brian Bors - van [Accessibility.nl](http://accessibility.nl/)
+<img height="500" alt="image" src="https://github.com/user-attachments/assets/e4e90800-7dcc-4215-9ed5-d5039bf5d88b" />
+
 
 
