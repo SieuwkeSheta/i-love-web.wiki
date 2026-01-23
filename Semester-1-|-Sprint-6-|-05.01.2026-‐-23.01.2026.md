@@ -3,6 +3,13 @@
 
 [Sprint planning](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/sprint-planning.md)
 
+## Vrij 16 jan 
+### We ❤️ Web - Marcel Fleuren - van het [101 coding collective](https://010codingcollective.com/)
+<img width="500" alt="user-story" src="https://github.com/user-attachments/assets/f658d50d-83ce-4ea9-9f4b-0810ccdacc66" />
+
+<img width="500" alt="user-story" src="https://github.com/user-attachments/assets/37427dd0-db6a-48d5-8468-a418a403e1fc" />
+
+
 
 ## Vrij 23 jan
 ### Retrospect sprint 6
