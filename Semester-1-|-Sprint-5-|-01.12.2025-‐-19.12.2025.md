@@ -287,7 +287,7 @@ Feedback Erwin van de Beer en Mariëtte Muris
 
 ## Wo 17 dec
 ## Do 18 dec
-## Vrij 19 dec | 🎄End of the year party 🎄
+## Vrij 19 dec | 🎄End of the year party🎄
 
 
 
