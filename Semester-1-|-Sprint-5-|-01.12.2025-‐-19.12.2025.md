@@ -213,6 +213,22 @@ Extra's:
 ## Do 11 dec
 
 ## Vrij 12 dec
+### Code/Design review User Testing
+[Uitleg over Code/Design review User Testing](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/code-design-review-user-testing.md)
+
+Let tijdens het testen op de volgende punten:
+- **Moedig gebruikers aan om hardop te denken**: Laat ze hun gedachten uitspreken terwijl ze de taak uitvoeren. 
+- **Blijf neutraal**: Beïnvloed gebruikers niet.
+- **Observeer zonder in te grijpen**: Het is verleidelijk om uitleg te geven als je ziet dat iemand vastloopt, maar juist door te observeren ontdek je waar je ontwerp tekortschiet.
+- **Stel open vragen**: Als een gebruiker iets vraagt, beantwoord dan niet direct, maar vraag door. Bijvoorbeeld:
+>Gebruiker: Moet ik op deze knop klikken?
+>Jij: Wat denk je dat er gebeurt als je erop klikt?
+
+
+[Link naar 1e testresultaten van de User test](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website/issues/11#issuecomment-3645754240)
+
+[Link naar 2e testresultaten van de User test](https://github.com/SieuwkeSheta/fix-the-flow-interactive-website/issues/11#issuecomment-3646035070)
+
 ### We ❤️ Web - Brian Bors - van [Accessibility.nl](http://accessibility.nl/)
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/e4e90800-7dcc-4215-9ed5-d5039bf5d88b" />
 
@@ -251,4 +267,30 @@ Op de website van Ziggo.nl zijn het logo, de titel van de pagina en het oranje m
 [Code pen om in te werken - @Sidney en Anouk](https://codepen.io/Sidopjescherm/pen/bNpPEpx)
 
 [Scroll-driven Animations in CSS - @Webkit](https://webkit.org/blog/17101/a-guide-to-scroll-driven-animations-with-just-css/)
+
+### Laatste Sprint Review Opdrachtgever | Ad Connect
+[Link gemaakte website](https://sieuwkesheta.github.io/fix-the-flow-interactive-website/)
+
+<img width="800" alt="all-devices-black(4)" src="https://github.com/user-attachments/assets/f77f4a0b-8ec6-4135-afd5-3bc43ed79da5" />
+
+*Mockup van nieuws-pagina*
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/07146da5-fca5-4e5f-a083-e0457d51d7a4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/322aecaf-12e6-439e-8c83-6240286ccd09" />
+
+_Screenshots ontwerp in [figma](https://www.figma.com/design/6u38mXyN7LNhYCBArOF9TJ/Wireflow-filter-nieuwspagina--Ad-Connect?node-id=0-1&t=wtnDhfSvL6Hr19OU-1)_
+
+Feedback Erwin van de Beer en Mariëtte Muris
+- [ ] Filter naam veranderen van 'Nieuw binnen Ad opleidingen' naar 'Nieuwe Ad opleidingen'
+- [ ] Op nieuws pagina knoppen naar meerdere pagina's aanmaken
+- [ ] Active state van nieuws-pagina
+
+## Wo 17 dec
+## Do 18 dec
+## Vrij 19 dec
+
+
+
+
+
 
