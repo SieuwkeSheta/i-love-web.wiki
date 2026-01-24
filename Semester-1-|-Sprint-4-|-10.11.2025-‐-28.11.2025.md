@@ -353,7 +353,7 @@ Bronnen:
 ## Wo 26 nov
 
 ## Do 27 nov
-### 3e Sprint Review opdrachtgever
+### 3e Sprint Review opdrachtgever | Ad Connect
 [Link gemaakte website](https://sieuwkesheta.github.io/look-and-feel-corporate-identity/)
 
 <img width="1000"  alt="all-devices-black(3)" src="https://github.com/user-attachments/assets/d69af6f0-9d82-4a60-98a5-3c4d3fa8ecc1" />
