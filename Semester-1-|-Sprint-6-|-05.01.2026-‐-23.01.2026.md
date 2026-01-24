@@ -1,7 +1,45 @@
 ## Ma 5 jan
-### Sprint planning
+### Sprint planning en Briefing/Debriefing 
 
-[Sprint planning](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/sprint-planning.md)
+- [Uitleg sprint planning](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/sprint-planning.md)
+- [Issue Briefing/Debriefing](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/1)
+
+Voor de opdracht 'The Startup - Responsive Interactive Website' heb ik opdrachtgever 'Decathlon'.
+- [Huidige productpagina Decathlon](https://www.decathlon.nl/p/kampeertent-mh100-xxl-4-personen/105650/c98c251m8755590)
+   - [Debriefing Decathlon - 05-01-2026 - zonder emails .pdf](https://github.com/user-attachments/files/24493329/Debriefing.Decathlon.-.05-01-2026.-.zonder.emails.pdf)
+   - [Feedback opdrachtgever](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/1#issuecomment-3715159800)
+   - [Bewerkt - Debriefing Decathlon - 05-01-2026 - zonder emails .pdf](https://github.com/user-attachments/files/24493414/Bewerkt.-.Debriefing.Decathlon.-.05-01-2026.-.zonder.emails.pdf)
+
+## Di 6 jan
+
+## Wo 7 jan
+### Mobile first aanpak
+[Uitleg voor de mobile first aanpak](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/mobile-first.md)
+
+Volgorde 'Mobile First' aanpak:
+- Ontwerp voor een klein scherm
+- HTML Prototype
+- One Column Layout
+- Breakpoints
+- Responsive Design in Figma
+- Media queries
+
+## Do 8 jan
+
+## Vrij 9 jan
+### Code/Design review Mobile First
+[Uitleg voor Code/Design review Mobile First](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/code-design-review-mobile-first.md)
+
+Feedback gegeven aan medestudenten, samen met Tin, Kurollos en Angel:
+- [Feedback op Tin's Prototype HTML](https://github.com/WebTins/the-startup-responsive-interactive-website/issues/4#issuecomment-3728323027)
+- [Feedback op Roxy's One Column Layout](https://github.com/Rox-Codelabs/the-startup-responsive-interactive-website/issues/2)
+
+Feedback gekregen van medestudenten: 
+- [Feedback Tin, Kurollos en Angel op mijn Prototype HTML](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/2#issuecomment-3728252772)
+- [Feedback van team Triple op mijn Stylesheet/ Styleguide](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/9)
+
+
+
 
 ## Vrij 16 jan 
 ### We ❤️ Web - Marcel Fleuren - van het [101 coding collective](https://010codingcollective.com/)
