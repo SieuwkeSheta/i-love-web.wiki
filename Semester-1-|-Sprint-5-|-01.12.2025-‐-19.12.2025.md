@@ -216,5 +216,39 @@ Extra's:
 ### We ❤️ Web - Brian Bors - van [Accessibility.nl](http://accessibility.nl/)
 <img height="500" alt="image" src="https://github.com/user-attachments/assets/e4e90800-7dcc-4215-9ed5-d5039bf5d88b" />
 
+***
 
+## Ma 15 dec
+### Navigeren en Labels
+[Uitleg over Navigeren en Labels](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/navigeren-en-labels.md)
+
+Navigatie is de manier waarop de gebruiker door een website kan surfen en zoeken.
+
+>Uit het boek _Designing Web Navigation_ van James Kalbach:
+>- Navigatie geeft toegang tot de informatie op een website
+>- Navigatie toont waar je bent op een website
+>- Navigatie toont waar de website over gaat
+>- Navigatie laat het merk zien
+>- Navigatie zorgt voor geloofwaardigheid
+
+Hoe ontwerp je goede labels?
+- **Begrijpbare terminologie**: ‘gebruikersnaam’ i.p.v. ‘userid’
+- **Gebruik precieze en nauwkeurige woorden**: Precieze woorden is dus niet ‘voer gegevens in’, maar benoem welke gegevens moeten worden ingevuld, wees concreet.
+- **‘Do...with’**: Mensen zijn taakgericht, dus “Print deze brief”, “Koop festival tickets”.
+- **Labels niet laten overlappen**: Labels mogen niet overlappen (qua betekenis)
+
+### Straatnaambordjes en Bewegwijzering
+Op de website van Ziggo.nl zijn het logo, de titel van de pagina en het oranje menu-item straatnaambordjes, ze geven aan waar de gebruiker zich bevindt. Bewegwijzering zijn bijvoorbeeld de menu-items, daarmee kan een gebruiker ergens 'naartoe':
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/29df1db9-ab7a-47e6-a816-b513ddee98cc" />
+
+>Users spend most of their time on other sites. This means that users prefer your site to work the same way as all the other sites they already know. － Jacob's law
+
+## Di 16 dec
+### CSS challenge over Scroll-Driven Animations
+[Voorbeeld code pen (werkt in Chrome) - @Sidney en Anouk](https://codepen.io/Sidopjescherm/pen/EaKzrRR)
+
+[Code pen om in te werken - @Sidney en Anouk](https://codepen.io/Sidopjescherm/pen/bNpPEpx)
+
+[Scroll-driven Animations in CSS - @Webkit](https://webkit.org/blog/17101/a-guide-to-scroll-driven-animations-with-just-css/)
 
