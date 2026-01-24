@@ -276,7 +276,7 @@ _Screenshot van de 'Colour Contrast Analyzer' app_
 
 
 ## Do 30 okt
-### 2e Sprint Review opdrachtgever
+### 2e Sprint Review opdrachtgever | Ad Connect
 
 [Link gemaakte website](https://sieuwkesheta.github.io/all-human-accessible-website/)
 
