@@ -117,12 +117,79 @@ Microinteracties zijn kleine, subtiele animaties na een interactie. Bijvoorbeeld
 ## Do 15 jan
 
 ## Vrij 16 jan 
+### Code/Design Review User Testing
+[Uitleg over de Code/Design review User Testing](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/code-design-review-user-testing.md)
+
+[Issue User Story test resultaten](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/15)
+
 ### We ❤️ Web - Marcel Fleuren - van het [101 coding collective](https://010codingcollective.com/)
 <img width="500" alt="user-story" src="https://github.com/user-attachments/assets/f658d50d-83ce-4ea9-9f4b-0810ccdacc66" />
 
 <img width="500" alt="user-story" src="https://github.com/user-attachments/assets/37427dd0-db6a-48d5-8468-a418a403e1fc" />
 
+***
 
+## Ma 19 jan
+### Refactoring en Code Conventions
+[Uitleg over Refactoring en Code Conventies](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/refactoring-code-conventions.md)
+[Uitleg over Code conventies uit sprint 2](https://github.com/fdnd-task/the-client-website/blob/main/docs/code-conventies.md#geef-je-html-ademruimte)
+
+Code conventies zijn er om code overzichtelijk en goed onderhoudbaar te houden.
+
+- Ademruimte en inspringen
+
+Ademruimte en inspringen zorgen voor overzicht en het makkelijker kunnen aanpassen van je code. 
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/10ee29d9-d33f-4321-ba6d-5f2fb20a64db" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/6700e662-6984-40eb-a699-dfd337867228" />
+
+- Volgorde en nesten van CSS selectors
+
+Zorg dat je CSS bestand de volgorde en structuur van de HTML volgt. Hierdoor wordt het makkelijker om je werk terug te vinden, en aanpassingen te maken.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/ef30a952-6ee9-4d4f-87a3-481c3eb469b2" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/61440548-39c6-4d49-9bb0-cf7c36a97988" />
+
+- Nesten van media queries
+
+Door je Mobile First media queries te nesten, is het makkelijker om met verschillende formaten breakpoints te werken, en hou je meer overzicht.
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/9cfe88c6-0e76-409c-82ed-5af1343ee192" />
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/506f4c21-8e08-48fe-a3cc-a4670045ff91" />
+
+## Di 20 jan
+### CSS 'Deeltaak: UI Events' extra uitleg
+
+JS verander button text en image
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/82590ea0-9e4d-454a-8e0f-659e46278a40" />
+
+JS verander alle items behalve degene waar op geklikt is
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/bfbf06be-8d0a-4e1b-990f-fed423759c00" />
+
+Mouseover / Pointover event - verander gradiënt
+
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/3d435ee4-3b0c-449d-bf96-f20cc96fb9ad" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/af01c0f3-3adc-4e51-93f7-042e64cb3568" />
+
+## Wo 21 jan
+
+## Do 22 jan
+### Sprint Review | Decathlon
+
+[Link gemaakte website](https://sieuwkesheta.github.io/the-startup-responsive-interactive-website/index.html)
+
+<img width="800" alt="Mock-up-Decathlon-Design-Challange" src="https://github.com/user-attachments/assets/0a3b91d7-175c-4f96-888c-1a0f0c063db0" />
+
+_Mockup Decathlon product pagina_
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/d294bc67-ef04-430c-b173-8296ae150bb4" />
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/1604211a-0e7e-4dcc-a86b-5df2b3aaf46e" />
+
+_Screenshots ontwerp in [Figma](https://www.figma.com/design/Rmq7HSfcswcyVyDYHo3aML/Decathlon-Design-Challenge?node-id=0-1&t=AwdvXl2HYU58Oy8P-1)_
+
+[Feedback Trystian Offerman](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/20)
 
 ## Vrij 23 jan
 ### Retrospect sprint 6
