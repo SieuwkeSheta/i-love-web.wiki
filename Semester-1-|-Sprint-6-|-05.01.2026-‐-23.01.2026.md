@@ -170,8 +170,8 @@ JS verander alle items behalve degene waar op geklikt is
 
 Mouseover / Pointover event - verander gradiënt
 
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/3d435ee4-3b0c-449d-bf96-f20cc96fb9ad" />
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/af01c0f3-3adc-4e51-93f7-042e64cb3568" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/3d435ee4-3b0c-449d-bf96-f20cc96fb9ad" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/af01c0f3-3adc-4e51-93f7-042e64cb3568" />
 
 ## Wo 21 jan
 
