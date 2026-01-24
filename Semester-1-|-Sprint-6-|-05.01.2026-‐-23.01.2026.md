@@ -173,7 +173,19 @@ Mouseover / Pointover event - verander gradiënt
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/3d435ee4-3b0c-449d-bf96-f20cc96fb9ad" />
 <img height="200" alt="image" src="https://github.com/user-attachments/assets/af01c0f3-3adc-4e51-93f7-042e64cb3568" />
 
+Interactie 'klik op knop en verander andere radiobutton'
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/54206eaf-4afa-422c-8df1-6098ad43772a" />
+
 ## Wo 21 jan
+### Sprint wrap up en Sprint Review voorbereiden
+[Uitleg Sprint wrap up](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/wrap-up.md)
+
+Presentatie plan sprint review Decathlon
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ea0e5be2-eb84-4155-b076-cbc99f2e9f28" />
+
+
 
 ## Do 22 jan
 ### Sprint Review | Decathlon
