@@ -38,8 +38,83 @@ Feedback gekregen van medestudenten:
 - [Feedback Tin, Kurollos en Angel op mijn Prototype HTML](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/2#issuecomment-3728252772)
 - [Feedback van team Triple op mijn Stylesheet/ Styleguide](https://github.com/SieuwkeSheta/the-startup-responsive-interactive-website/issues/9)
 
+***
 
+## Ma 12 jan
+### Interaction Design / Microinteracties
+[Uitleg over Interaction Design en Microinteracties](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/interaction-design.md)
 
+>Joshua Porter, user experience designer, schrijft:
+>
+>Keep users in control by regularly surfacing system status, by describing causation (if you do this that will happen) and by giving insight into what to expect at every turn - Joshua Porter, [Principles of User Interface Design](http://bokardo.com/principles-of-user-interface-design/)
+
+**Microinteracties**
+
+Microinteracties zijn kleine, subtiele animaties na een interactie. Bijvoorbeeld een “like”-hartje dat beweegt als je erop klikt.
+
+## Di 13 jan
+
+## Wo 14 jan
+### Programming User Interaction / 12 Disney Animation Principes
+[Uitleg over programing user interaction en de 12 disney animation principles](https://github.com/fdnd-task/the-startup-responsive-interactive-website/blob/main/docs/programming-user-interaction.md) 
+
+<ins>Bronnen</ins>
+- [12 Disney’s motion principles in designing interface animations - @Medium](https://medium.com/@ruthiran_b/disneys-motion-principles-in-designing-interface-animations-9ac7707a2b43)
+- [12 Principles of Animation - @AlanBeckerTutorials](https://www.youtube.com/watch?v=uDqjIdI4bF4&list=PL-bOh8btec4CXd2ya1NmSKpi92U_l6ZJd&index=15)
+- [Sketching Interface Animations - @Valhead](https://valhead.com/2016/12/08/sketching-interface-animations-an-interview-with-eva-lotta-lamm/)
+- [UI Animation @Interactiondesign Foundation](https://www.interaction-design.org/literature/article/ui-animation-how-to-apply-disney-s-12-principles-of-animation-to-ui-design?srsltid=AfmBOoqNdqZBhDpOddsxgzqz1F0fX9iZ-ctMTQbBmdD1beLlwt9PrkIq#4._straight-ahead_action_and_pose_to_pose-4)
+
+**12 Disney Animation Principes:**
+- Squash and stretch
+  - In animation, Squash and Stretch represents an object’s gravity, mass, weight, and flexibility.
+  - In interfaces, Squash and stretch can be easily related to buttons. A button’s pressed state is Squash.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*NRsovBl-9n-lN34MqJcTWw.gif" />
+
+- Anticipation
+  - Anticipation informs the viewers about what’s gonna happen.
+  - In interfaces, hover states are fine examples of this.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*zBiEtECucOQeZRE63AVMLw.gif" />
+
+- Staging
+  - Staging choreographs the scenes.
+  - In interfaces, staging decides where the elements are placed and how they are choreographed when an interaction happens.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*vmsZnbBP0mciOPcV0worAw.gif" />
+
+- Straight ahead action and pose to pose
+  - Straight-ahead animation is created, drawing frame-by-frame from start to finish
+  - The pose-to-pose technique involves creating the key frame first—a frame in the beginning, middle and end. Then, in the case of computer animation, the animation software completes the rest automatically for you. 
+<img width="200" alt="user-story" src="https://github.com/user-attachments/assets/2081717d-dbd3-4c68-a2b0-f072c2c33dec" />
+
+- Follow through and overlapping action
+  - When the rabbit starts its motion, its ears might start off with an Offset with its body (_Overlapping action_) and when it lands, its ears would still be in motion (_Follow through_).
+  - In interfaces, elements can be made to overshoot (_Follow through_) their position before coming to rest to make them feel more natural.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*14EYuz2CAtwahGZx_0Ri2g.gif" />
+
+- Slow in and slow out
+  - Most of the objects in the real world follow motions which are eased. That is, an object’s motion is not abrupt. A free falling object starts slowly and then gains momentum. _The cards on the left have no easing._
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*UlQH9mSdF-1WdJIewieI5A.gif" />
+
+- Arc
+  - A ball thrown from a height follows a parabolic path. Arcs make things more natural.
+  - In interfaces, elements which are following a diagonal path can be made more natural by following an arc.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*qOobLWXLB22AUA1-2stCCQ.gif" />
+
+- Secondary action
+  - In animation, secondary action is used to support or enhance the primary action of an object.
+  - In interfaces, secondary action can be used to make primary actions more prominent.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*-dwSkfjvvqofdI82ZwYEFA.gif" />
+
+- Timing
+  - In traditional animation, timing informs how the frames are drawn.
+  - Usually, most of the interface animations lie between **200–600ms**. Interactions like hover and feedbacks are around **300ms** and elaborated motions like transitions are around **500ms**. _The transition on the right makes the user wait too long._
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*C_35HUZWrVUTYmQItvtWgw.gif" />
+
+- Exaggeration and Appeal
+  - Important characters in the scene must be appealing and at the same time
+  - In interfaces, important interactions can be exaggerated to gain user’s attention.
+<img width="200" alt="user-story" src="https://miro.medium.com/v2/resize:fit:1050/1*HUTzsvJJxJaLMBXXLuKNFg.gif" />
+
+## Do 15 jan
 
 ## Vrij 16 jan 
 ### We ❤️ Web - Marcel Fleuren - van het [101 coding collective](https://010codingcollective.com/)
