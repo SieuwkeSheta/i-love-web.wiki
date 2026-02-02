@@ -45,6 +45,19 @@ JSON Object _lijst (array)_ meervoud
 ]
 ```
 
+### Data fetchen
+- [Uitleg oefenen met Data fetchen](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/sprint-planning.md#data-fetchen)
+- [FDND whois CMS (Content Management System)](https://whois.fdnd.nl/admin)
+
+Dynamisch laden van data in de browser met de Console, van bijv: https://fdnd.nl/, via een JSON API:
+
+```JS
+personResponse = await fetch('https://fdnd.directus.app/items/person/276')
+person = await personResponse.json()
+
+console.log(person)
+```
+
 ### Mini quiz: NodeJS en Liquid
 1. Hoe link je bestanden vanuit je _public_ map?
 <br> _"Door een `/` vóór je link te zetten, bijv: `/style/style.css`."_
