@@ -1,5 +1,5 @@
 ## Ma 2 feb
-### Sprint planning en Visitekaartje met NodeJS, JSON en Liquid
+### Sprint planning en Visitekaartje met NodeJS
 - [Uitleg sprint planning](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/sprint-planning.md)
 - [uitleg visitekaartje met NodeJS](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/visitekaartje-met-nodejs.md)
 
@@ -14,6 +14,7 @@
 >
 > Data fetchen = Data binnenhalen
 
+### JSON
 JSON Object enkelvoud
 ```JSON
 {
