@@ -15,6 +15,8 @@
 > Data fetchen = Data binnenhalen
 
 ### JSON
+[Uitleg oefenen met JSON](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/sprint-planning.md#oefenen-met-json)
+
 JSON Object enkelvoud
 ```JSON
 {
