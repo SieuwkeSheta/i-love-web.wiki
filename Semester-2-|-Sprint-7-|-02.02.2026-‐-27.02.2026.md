@@ -78,3 +78,45 @@ console.log(person)
 <br> _"Packages gemaakt door vele honderde **open source** ontwikkelaars, die gratis gebruikt mogen worden."_
 
 7. Welke _liquid_ filters heb je al gebruikt?
+
+## Di 3 feb
+
+## Wo 4 feb
+### Routes en Views
+[Uitleg over Routes en Views](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#oefenen-met-routes-en-views)
+
+> [!NOTE]
+> - Routes zijn de stukjes achter de URL waar je site op draait.
+> - Routes kun je koppelen aan Views, door een callback function. Elke keer dat een bezoeker een bepaalde route bezoekt, wordt de callback function uitgevoerd. In die functie wordt een view gerenderd.
+
+### Liquid filters
+[Uitleg over Liquid filters](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#spelen-met-liquid-filters)
+
+
+### Checkout - zelftest
+1. Hoe zou je Liquid beschrijven?
+<br> Het is een taal die dynamische data kan ophalen uit een database.
+
+2. Wat kun je met Liquid filters doen?
+<br> Data ophalen uit de database.
+
+3. Kun je Liquid code in de browser zien als je de HTML broncode bekijkt?
+<br> Nee, de code veranderdt in een string met text.
+
+4. Waar wordt Liquid code uitgevoerd?
+<br> Op een server.
+
+5. Waar wordt HTML uitgevoerd?
+<br> In de browser.
+
+6. Wat is een route?
+<br> Stukjes achter de URL waar je site op draait.
+
+7. Wat hebben routes met bestandsnamen te maken?
+<br> Routes kun je koppelen aan bestandsnamen met een _callback functie_ Elke keer dat een bezoeker een bepaalde route bezoekt, wordt de callback function uitgevoerd. In die functie wordt een bestandsnaam gerenderd.
+
+8. Kun je in je browser zien welke bestandsnamen je voor views hebt gebruikt? Kon dat vorig semester wel?
+<br> Ja, bij de inspector mode onder het kopje 'Network'. Dat kon vorige semester niet, want toen hadden we onze content niet op een server draaien.
+
+9. Wat doet JSON.parse()?
+<br> Zorgt dat een string aan text gelezen kan worden als JSON.
