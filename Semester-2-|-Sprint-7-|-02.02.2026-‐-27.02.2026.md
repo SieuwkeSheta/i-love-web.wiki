@@ -94,7 +94,7 @@ Voor het maken van een nieuwe pagina:
 1. Maak een nieuw leeg bestand aan in de map `views`, bijv: `practice.liquid`.
 2. Maak een extra route aan voor de URL in `server.js`, bijv: `/oefenen`. Zorg dat `practice.liquid` gerenderd wordt als die URL bezocht wordt.
 
-> Naam van de route hoeft <ins>niet</ins> hetzelfde te zijn als de bestandsnaam
+> Naam van de route hoeft _niet_ hetzelfde te zijn als de bestandsnaam
 
 Voorbeeld:
 ```JS
@@ -105,8 +105,20 @@ app.get('/oefenen', async function (request, response) {
 ```
 
 ### Liquid filters
-[Uitleg over Liquid filters](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#spelen-met-liquid-filters)
+- [Uitleg over Liquid filters](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#spelen-met-liquid-filters)
+- [Lijst met Liquid filters](https://liquidjs.com/filters/overview.html)
 
+> [!NOTE]
+> - `{{ ... }}` - Place holders (Obejcts, Variables): om data op te halen
+> - `{{ ... | ... }}` - Filters: om de opgehaalde data aan te passen
+> - `{% ... %}` - Tags: om logica toe te voegen aan data bijv. voor datums
+
+Voorbeeld:
+```HTML
+{{ article.published_at | date: '%a, %b %d, %y' }} => Fri, Jul 17, 15
+```
+
+### JSON.parse()
 
 ### Checkout - zelftest
 1. Hoe zou je Liquid beschrijven?
