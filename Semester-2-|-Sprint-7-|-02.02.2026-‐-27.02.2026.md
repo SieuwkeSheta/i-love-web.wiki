@@ -119,7 +119,7 @@ Voorbeeld:
 ```
 
 ### JSON.parse()
-[Uitleg over JSON.parse() @MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
+[Uitleg over JSON.parse() - @MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
 > [!NOTE]
 > JSON.parse() zorgt dat een string aan text gelezen kan worden in JS als JSON
