@@ -121,6 +121,9 @@ Voorbeeld:
 ### JSON.parse()
 [Uitleg over JSON.parse() @MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
+> [!NOTE]
+> JSON.parse() zorgt dat een string aan text gelezen kan worden in JS als JSON
+
 Voorbeeld om custom data uit de database als string om te zetten in JSON, moet in het `server.js` bestand:
 ```JS
 // Vul hier jouw eigen ID in (zie de instructies in de leertaak)
@@ -166,4 +169,4 @@ Voorbeeld om custom data uit de database te halen in Liquid:
 <br> Ja, bij de inspector mode onder het kopje 'Network'. Dat kon vorige semester niet, want toen hadden we onze content niet op een server draaien.
 
 9. Wat doet JSON.parse()?
-<br> Zorgt dat een string aan text gelezen kan worden als JSON.
+<br> Zorgt dat een string aan text gelezen kan worden in JS als JSON.
