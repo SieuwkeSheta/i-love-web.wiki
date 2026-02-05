@@ -143,7 +143,7 @@ Voorbeeld om custom data uit de database te halen in Liquid:
 ```
 {{ person.custom.residence }}
 ```
-### Checkout - zelftest Liquid, Routes en JSON.parse()
+### Checkout - Mini quiz: Liquid, Routes en JSON.parse()
 1. Hoe zou je Liquid beschrijven?
 <br> Het is een taal die dynamische data kan ophalen uit een database.
 
