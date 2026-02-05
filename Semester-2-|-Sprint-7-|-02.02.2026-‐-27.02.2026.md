@@ -119,7 +119,27 @@ Voorbeeld:
 ```
 
 ### JSON.parse()
+[Uitleg over JSON.parse() @MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
+Voorbeeld om custom data uit de database als string om te zetten in JSON, moet in het `server.js` bestand:
+```JS
+// Vul hier jouw eigen ID in (zie de instructies in de leertaak)
+const personID = 276
+
+// Doe een fetch naar een URL op de WHOIS API, ga pas verder als de fetch gelukt is
+const personResponse = await fetch('https://fdnd.directus.app/items/person/' + personID)
+
+// Lees van de response van die fetch het JSON object in, waar we iets mee kunnen doen
+const personResponseJSON = await personResponse.json()
+
+const personData = personResponseJSON.data
+personData.custom = JSON.parse(personData.custom)
+```
+
+Voorbeeld om custom data uit de database te halen in Liquid:
+```
+{{ person.custom.residence }}
+```
 ### Checkout - zelftest
 1. Hoe zou je Liquid beschrijven?
 <br> Het is een taal die dynamische data kan ophalen uit een database.
