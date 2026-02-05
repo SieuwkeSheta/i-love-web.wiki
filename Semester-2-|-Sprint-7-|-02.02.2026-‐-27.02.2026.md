@@ -63,7 +63,7 @@ console.log(person)
 <br> _"Door een `/` vóór je link te zetten, bijv: `/style/style.css`."_
 
 2. Wanneer moet je je server herstarten?
-<br> _"Als je de huidige taak wil stoppen en controle wil terugkrijgen van het programma."_
+<br> _"Als je aanpassingen maakt in het `server.js` bestand."_
 
 3. Wat moet je doen om je server te herstarten?
 <br> _"Door in de terminal de toetscombinatie (`ctrl` + `c`) in te voeren, om de huidige taak te stoppen. En voor het herstarten in de terminal het commando `npm start` uit te voeren."_
@@ -78,6 +78,7 @@ console.log(person)
 <br> _"Packages gemaakt door vele honderde **open source** ontwikkelaars, die gratis gebruikt mogen worden."_
 
 7. Welke _liquid_ filters heb je al gebruikt?
+<br> _"{{ person.name }} om mijn naam uit de database te halen."_
 
 ## Di 3 feb
 
@@ -88,6 +89,20 @@ console.log(person)
 > [!NOTE]
 > - Routes zijn de stukjes achter de URL waar je site op draait.
 > - Routes kun je koppelen aan Views, door een callback function. Elke keer dat een bezoeker een bepaalde route bezoekt, wordt de callback function uitgevoerd. In die functie wordt een view gerenderd.
+
+Voor het maken van een nieuwe pagina:
+1. Maak een nieuw leeg bestand aan in de map `views`, bijv: `practice.liquid`.
+2. Maak een extra route aan voor de URL in `server.js`, bijv: `/oefenen`. Zorg dat `practice.liquid` gerenderd wordt als die URL bezocht wordt.
+
+> Naam van de route hoeft <ins>niet</ins> hetzelfde te zijn als de bestandsnaam
+
+Voorbeeld:
+```JS
+app.get('/oefenen', async function (request, response) {
+   // Render practice.liquid uit de Views map en geef de opgehaalde data mee, in een variabele genaamd person
+   response.render('practice.liquid', {person: personResponseJSON.data})
+})
+```
 
 ### Liquid filters
 [Uitleg over Liquid filters](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/INSTRUCTIONS.md#spelen-met-liquid-filters)
