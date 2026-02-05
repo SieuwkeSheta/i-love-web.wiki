@@ -58,7 +58,7 @@ person = await personResponse.json()
 console.log(person)
 ```
 
-### Mini quiz: NodeJS en Liquid
+### Checkout - Mini quiz: NodeJS en Liquid
 1. Hoe link je bestanden vanuit je _public_ map?
 <br> _"Door een `/` vóór je link te zetten, bijv: `/style/style.css`."_
 
@@ -143,7 +143,7 @@ Voorbeeld om custom data uit de database te halen in Liquid:
 ```
 {{ person.custom.residence }}
 ```
-### Checkout - zelftest
+### Checkout - zelftest Liquid, Routes en JSON.parse()
 1. Hoe zou je Liquid beschrijven?
 <br> Het is een taal die dynamische data kan ophalen uit een database.
 
