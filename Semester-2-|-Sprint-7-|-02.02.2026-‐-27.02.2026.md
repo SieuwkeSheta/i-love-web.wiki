@@ -170,3 +170,9 @@ Voorbeeld om custom data uit de database te halen in Liquid:
 
 9. Wat doet JSON.parse()?
 <br> Zorgt dat een string aan text gelezen kan worden in JS als JSON.
+
+## Vrij 6 feb
+### Bevindingen code uitleg server-side
+
+- Je kunt routes aanmaken voor nieuwe pagina's
+- Je kunt strings omzetten in bruikbare code, zoals `JSON.parse()`
