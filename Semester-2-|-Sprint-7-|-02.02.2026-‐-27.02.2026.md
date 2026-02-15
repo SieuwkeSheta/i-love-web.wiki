@@ -266,4 +266,10 @@ Feedback gegeven aan medestudenten, met Jasin:
 Feedback gekregen van medestudenten:
 - Feedback van Mathijs en Heba: [1](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/8), [2](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/9) en [3](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/10)
 
+### We ❤️ Web - Susan Lau - van [campspace](https://campspace.com/nl)
+<img width="500" alt="user-story" src="https://github.com/user-attachments/assets/8ec6586d-560d-4031-8d97-7ad6c882b78c" />
+
 ***
+
+
+
