@@ -261,7 +261,7 @@ Op de website van Ziggo.nl zijn het logo, de titel van de pagina en het oranje m
 >Users spend most of their time on other sites. This means that users prefer your site to work the same way as all the other sites they already know. － Jacob's law
 
 ## Di 16 dec
-### CSS challenge over Scroll-Driven Animations
+### 11e CSS challenge over Scroll-Driven Animations
 [Voorbeeld code pen (werkt in Chrome) - @Sidney en Anouk](https://codepen.io/Sidopjescherm/pen/EaKzrRR)
 
 [Code pen om in te werken - @Sidney en Anouk](https://codepen.io/Sidopjescherm/pen/bNpPEpx)
