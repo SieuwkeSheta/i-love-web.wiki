@@ -176,3 +176,94 @@ Voorbeeld om custom data uit de database te halen in Liquid:
 
 - Je kunt routes aanmaken voor nieuwe pagina's
 - Je kunt strings omzetten in bruikbare code, zoals `JSON.parse()`
+
+### Code/ Design Review Node.JS Visitekaartje
+[Uitleg over de Code/Design review van Node.JS voor het visitekaartje](https://github.com/fdnd-task/connect-your-tribe-profile-card/blob/main/docs/code-design-review-nodejs.md)
+
+Feedback gegeven aan medestudenten:
+- [Feedback voor Maarten](https://github.com/MaartentePoele/connect-your-tribe-profile-card/issues/1#issuecomment-3859331097)
+- [Feedback voor Mathijs](https://github.com/MathijsN/connect-your-tribe-profile-card/issues/1#issuecomment-3859670144)
+- [Feedback voor Julian](https://github.com/JulianDavelaar/connect-your-tribe-profile-card/issues/1#issuecomment-3864780171)
+
+Feedback gekregen van medestudenten:
+- [Feedback van Maarten](https://github.com/SieuwkeSheta/connect-your-tribe-profile-card/issues/2#issuecomment-3859344714)
+- Feedback van Mathijs: [1](https://github.com/SieuwkeSheta/connect-your-tribe-profile-card/issues/2#issuecomment-3859771705), [2](https://github.com/SieuwkeSheta/connect-your-tribe-profile-card/issues/2#issuecomment-3859795062) en [3](https://github.com/SieuwkeSheta/connect-your-tribe-profile-card/issues/2#issuecomment-3859827898)
+
+***
+
+## Ma 9 feb
+### Sorteren in de Database
+[Uitleg over sorteren in de database](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/squad-page-ontwerpen.md#sorteren)
+
+>[!NOTE]
+> Query parameter = een stuk informatie dat wordt toegevoegd aan de URL van een pagina om extra informatie te geven aan de server die de pagina laad
+> 
+>Syntax (`https://voorbeeld.nl/pagina?zoekterm=laptop&sorteer=prijs`):
+> - **?**: Start de query-string.
+> - **Key=Value**: De parameter, zoals categorie=schoenen.
+> - **&**: Scheidt meerdere parameters van elkaar.
+>
+
+- [Lijst met _query parameters_ in Directus](https://directus.io/docs/guides/connect/query-parameters)
+- [Lijst met filter regels in Directus](https://directus.io/docs/guides/connect/filter-rules)
+- [Lijst met _Liquid Markup_](https://docs.modyo.com/en/platform/channels/liquid-markup.html)
+
+## Di 10 feb
+### 12e CSS Challenge: Container queries en units
+[12e CSS Challenge, Container queries en units, met oefeningen voor het leren en begrijpen van "Container queries en units" in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_containers.md)
+
+## Wo 11 feb
+### Filteren en Sorteren met Node.JS, JSON en de API
+[Uitleg over het filteren en sorteren met Node.JS, JSON en de API](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/filteren-en-sorteren.md)
+
+[If...Else statements in JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
+[If...Else statements in Liquid](https://liquidjs.com/tags/for.html)
+
+>[!NOTE]
+> Server-side rendering = opgehaalde data wordt als variabele meegegeven aan de Liquid view. Hiermee wordt de code in jouw Liquid view uitgevoerd en als volledige HTML in de _response_ teruggegeven aan de browser.
+>
+>`response.render('index.liquid', {persons: personResponseJSON.data, squads: squadResponseJSON.data})`
+>
+
+Voorbeeld van een _for loop_:
+```LIQUID
+{% for person in persons %}
+  <article>
+    <h2>{{ person.name }}</h2>
+    <p>{{ person.bio }}</p>
+  </article>
+{% endfor %}
+```
+Liquid wandelt automatisch door alle personen heen, en herhaalt voor élke persoon de HTML die je in de loop zet. _For loops_ werken voor _arrays_.
+
+### Checkout - Vragen beantwoorden
+1. Wat is een _query paramter_?
+<br> Een stuk informatie dat wordt toegevoegd aan de URL van een pagina om extra informatie te geven aan de server die de pagina laad.
+
+2. Op wat voor soort data kun je _for loops_ gebruiken?
+<br> Ze werken voor _arrays_, dus een lijst met data. 
+
+3. Welke Liquid tags ken je inmiddels?
+<br> `{% if %}`, `{%  endif %}`, `{% for %}`, `{% endfor %}`, `{% else %}` en `{% elsif %}`
+
+4. Welke Liquid filters heb je al gebruikt?
+<br> `{{ personDetail.birthdate |  date: '%B %d%q, %Y'}}` voor het aanpassen van de manier hoe de geboorte datum wordt laten zien. 
+
+5. Wat versta jij onder URL design, en nette URLs?
+<br> Een korte, overzichtelijke en duidelijk URL adres. Voorbeeld: `example.com/running-shoes`
+
+6. Wat vind je lelijke URLs?
+<br> Voorbeeld: `example.com/?id=123&sort=desc` 
+
+## Vrij 12 feb
+### Code/ Design Review individuele Squad Page
+[Uitleg over de code/design review van de individuele Squad Page](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/code-design-review-design-squadpage.md)
+
+Feedback gegeven aan medestudenten, met Jasin:
+- [Feedback aan Mathijs](https://github.com/MathijsN/connect-your-tribe-squad-page/issues/5)
+- [Feedback aan Heba](https://github.com/hebaahx/connect-your-tribe-squad-page/issues/3)
+
+Feedback gekregen van medestudenten:
+- Feedback van Mathijs en Heba: [1](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/8), [2](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/9) en [3](https://github.com/SieuwkeSheta/connect-your-tribe-squad-page/issues/10)
+
+***
