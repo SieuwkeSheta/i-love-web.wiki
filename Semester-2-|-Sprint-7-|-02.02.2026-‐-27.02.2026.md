@@ -271,6 +271,193 @@ Feedback gekregen van medestudenten:
 
 ***
 
+## Ma 16 feb
+### User Generated Content
+[Uitleg over 'User Generated Content'](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/user-generated-content.md)
+
+#### HTTP request
+
+<ins>Standaard HTTP request:</ins>
+<br>Een website doet een HTTP (HyperText Transfer Protocol) request naar een server voor een kattenplaatje. De server geeft een response met het betreffende plaatje, zodat de browser het kan laten zien:
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/1c9edadf-1cab-4074-b12a-40062fc7c598" />
+
+> _Julia Evans @Bork_
+
+<ins>HTTP request via eigen NodeJS server en via Directus:</ins>
+<br>Een website doet een HTTP (HyperText Transfer Protocol) request naar de eigen NodeJS server (die op Render staat), die server doet ook een HTTP request naar de Directus API. Directus geeft een response aan de NodeJS server, die server geeft een response aan de browser.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/e611e9ff-a5be-4b3b-aa87-d75c67dfdf3f" />
+
+> _Eigen tekening_
+
+#### GET vs POST
+ `GET`: Elk adres dat je invoert in je browser, en elke link die je bezoekt met een `<a href="/een-url">`, zorgt voor een `GET` request. `GET` requests halen alleen gegevens op: `GET /something`. Formulieren gebruiken standaard ook een `GET` method.
+
+`POST`: Bij het maken van een formulier kun je de method veranderen naar `method="POST"`, waarmee je aangeeft dat je iets naar de server gaat sturen. Je wilt nieuwe gegevens opslaan, een bericht toevoegen, een like uitdelen aan een recept, of een product toevoegen aan je wensenlijst.
+
+> Als frontender heb je vooral te maken met POST requests als je formulieren ontwerpt en maakt. Bedenk hierbij dus dat eigenlijk alles wat iets verandert in een database een formulier nodig heeft. Ook als dat formulier niet als een standaard formulier met invoervelden is ontworpen. Denk hierbij aan “Add to cart” buttons, “Like” buttons, “Favorite” buttons, etc. Je houdt hier (in je breakdown) rekening mee als je een ontwerp omzet naar HTML.
+
+[Oefenen met POST](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/user-generated-content.md#oefenen-met-een-post)
+
+<details>
+<summary>Voorbeeld Oefening 2: een formulier met een POST én een server:</summary>
+
+```JS
+// Dit voeg je toe aan server.js
+
+// 1. Maak een lege array aan
+let messagesArray = []
+
+// 2. Luister naar GET requests op /berichten
+app.get('/berichten', async function (request, response) {
+  // Render meteen de messages view, en geef de messages array mee
+  response.render('messages.liquid', {
+    messages: messagesArray
+  })
+})
+
+// 3. Luister naar POST requests, ook op /berichten
+app.post('/berichten', async function (request, response) {
+  // Voeg de inhoud van het tekstveld toe aan de array
+  messagesArray.push(request.body.message)
+  // En stuur de browser terug naar /berichten, waar die een GET request uitvoert
+  // De browser komt hierdoor dus weer “terug” bij 2, waardoor de view opnieuw gerenderd wordt
+  response.redirect(303, '/berichten')
+})
+```
+```Liquid
+{# Dit staat in messages.liquid #}
+
+{% for message in messages %}
+   <p>{{ message }}</p>
+{% endfor %}
+
+<form method="POST" action="/berichten">
+   <label>
+     Nieuw bericht:
+     <input type="text" name="message" required>
+   </label>
+   <button type="submit">Voeg toe!</button>
+</form>
+```
+</details>
+
+<details>
+<summary>Voorbeeld Oefening 3: een formulier met een POST, én een server, én Directus:</summary>
+
+In plaats van een simpele array aanmaken in onze server, lezen we dan `messages` uit Directus in:
+
+```JS
+// Dit voeg je toe aan server.js
+
+app.get('/berichten', async function (request, response) {
+
+  // Filter eerst de berichten die je wilt zien, net als bij personen
+  // Deze database wordt gedeeld door iedereen, dus verzin zelf een handig filter,
+  // bijvoorbeeld je teamnaam, je projectnaam, je person ID, de datum van vandaag, etc..
+  const params = {
+    'filter[for]': 'demo-16-februari',
+  }
+  
+  // Maak hiermee de URL aan, zoals we dat ook in de browser deden
+  const apiURL = 'https://fdnd.directus.app/items/messages?' + new URLSearchParams(params)
+  
+  // En haal de data op, via een GET request naar Directus
+  const messagesResponse = await fetch(apiURL)
+  
+  // Zet de JSON daarvan om naar een object
+  const messagesResponseJSON = await messagesResponse.json()
+  
+  // Die we vervolgens doorgeven aan onze view
+  response.render('messages.liquid', {
+    messages: messagesResponseJSON.data
+  })
+
+})
+```
+
+Het bewaren in Directus is iets ingewikkelder dan onze `messages.push()` uit de tweede oefening. We kunnen in onze database een `for`, `from` en `text` opslaan, en dat doen we als volgt:
+
+```JS
+// Dit voeg je toe aan server.js
+
+app.post('/berichten', async function (request, response) {
+
+  // Stuur een POST request naar de messages database
+  // Een POST request bevat ook extra parameters, naast een URL
+  await fetch('https://fdnd.directus.app/items/messages', {
+
+    // Overschrijf de standaard GET method, want ook hier gaan we iets veranderen op de server
+    method: 'POST',
+
+    // Geef de body mee als JSON string
+    body: JSON.stringify({
+      // Dit is zodat we ons bericht straks weer terug kunnen vinden met ons filter
+      for: 'demo-16-februari',
+      // En dit is ons eerdere formulierveld
+      text: request.body.message
+    }),
+
+    // En vergeet deze HTTP headers niet: hiermee vertellen we de server dat we JSON doorsturen
+    // (In realistischere projecten zou je hier ook authentication headers of een sleutel meegeven)
+    headers: {
+      'Content-Type': 'application/json;charset=UTF-8'
+    }
+
+  })
+
+})
+```
+
+De `messages.liquid` blijft hetzelfde.
+
+```Liquid
+{# Dit staat in messages.liquid #}
+
+{% for message in messages %}
+   <p>{{ message }}</p>
+{% endfor %}
+
+<form method="POST" action="/berichten">
+   <label>
+     Nieuw bericht:
+     <input type="text" name="message" required>
+   </label>
+   <button type="submit">Voeg toe!</button>
+</form>
+```
+</details>
+
+## Di 17 feb
+
+## Wo 18 feb
+### Wrap-up
+[Uitleg over de Wrap-up](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/wrap-up.md#wrap-up)
+
+#### Standup 
+[Uitleg over een Standup](https://github.com/fdnd-task/connect-your-tribe-squad-page/blob/main/docs/wrap-up.md#standup)
+De _Daily standup_ is een dagelijkse bijeenkomst van het Scrumteam van maximaal 15 minuten. Het doel van de daily standup meeting is om werkzaamheden op elkaar af te stemmen en een plan te hebben voor de komende 24 uur. De tijd en plaats van de daily standup meeting zijn altijd hetzelfde. In de _Daily standup_ los je problemen niet op, dat komt daarna!
+
+<ins>Aanpak</ins>
+1. Wat heb je aan het project gedaan sinds de vorige keer dat het team samenkwam?
+2. Wat ga je doen?
+3. Waar heb je hulp bij nodig of waar loop je vast?
+
+
+### Workshop Advanced NodeJS | Create, Read, Update, Delete. | Justus
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/74888fc0-9e6a-4265-953d-9fc45d6cb93d" />
+
+> [!NOTE]
+> - GET = Ophalen van data
+> - POST = Versturen van data
+> - PATCH = Kleine stukjes data updaten
+> - PUT = Veranderd hele data
+> - DELETE = Verwijderd data ⚠️Gevaarlijk⚠️
+
+## Do 19 feb
+
 ## Vrij 20 feb
 ### Retrospect sprint 7
 #### Vragenlijst / Zelftest
@@ -282,53 +469,55 @@ Feedback gekregen van medestudenten:
 
 3pnt = 🥞 | I got this
 
-1) Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken.
+1) Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken. 😅
 
-2) Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code.
+2) Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code. 🤓
 
-3) Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is.
+3) Ik kan met commando’s in de terminal een NodeJS project starten en stoppen, en kan uitleggen wanneer herstarten nodig is. 🥞
 
-4) Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server.
+4) Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server. 😅
 
-5) Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken.
+5) Ik weet wat URLs zijn, en kan de verschillende onderdelen van een URL benoemen en gebruiken. 😅
 
-6) Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp.
+6) Ik weet wat in Express routes en route parameters zijn, en ik kan zelf een nieuwe route aanmaken volgens mijn eigen URL ontwerp. 🤓
 
-7) Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken.
+7) Ik weet wat de request en response argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken. 😅
 
-8) Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen.
+8) Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen. 😅
 
-9) Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is.
+9) Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is. 🤓
 
-10) Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints.
+10) Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints. 😅
 
-11) Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen. 
+11) Ik kan data uit een REST API filteren, sorteren of doorzoeken door query parameters aan te passen. 😅
 
-12) Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen.
+12) Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik data aan een view meegeef om dynamische HTML te renderen. 😅
 
-13) Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials.
+13) Ik weet hoe ik in Liquid partials kan maken en gebruiken, en data mee kan geven aan partials. 🤓
 
-14) Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken.
+14) Ik weet hoe ik verschillende Liquid filters toe kan passen en waar ik kan vinden hoe ze werken. 🤓
 
-15) Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter.
+15) Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter. 😅
 
-16) Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view.
+16) Ik weet wat control flow in Liquid is, en hoe ik if en for loops kan gebruiken in een Liquid view. 😅
 
-17) Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript.
+17) Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript. 😅
 
-18) Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises.
+18) Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises. 🫣
 
-19) Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS.
+19) Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS. 😅
 
-20) Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views.
+20) Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views. 😅
 
-21) Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter.
+21) Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter. 😅
 
-22) Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code.
+22) Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code. 😅
 
-23) Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix.
+23) Ik weet hoe ik verschillende UI states uit de UI stack kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix. 🫣
 
-24) Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen.
+24) Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen. 😅
 
-25) Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection.
+25) Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection. 🫣
+
+Totaal aantal puntent: 29
 
