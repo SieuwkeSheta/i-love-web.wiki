@@ -166,3 +166,18 @@ Express Response Methods
 - Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
 <br> Directus API: `https://fdnd.directus.app/items/person/?fields=fav_tag&groupBy=fav_tag&aggregate[count]=fav_tag`
 <br> Uitleg: `&groupBy=fav_tag` groepeert de 'fav_tag's en `&aggregate[count]=fav_tag` telt alle personen met die gegroepeerde 'fav_tag'
+
+## Do 12 ma
+### 1e Sprint review opdrachtgever | Snappthis
+
+**Persoonlijke feedback**
+
+> Goed gebruik gemaakt van de manier waarop je data ophaalt door eerst de database te onderzoeken
+
+**Algemene feedback/ nieuwe afspraken**
+
+[Zelf gemaakt overzicht](https://github.com/user-attachments/files/26465652/1e.Sprintreview.Snappthis-12-03-2026-Algemene.feedback-afspraken.pdf)
+
+<img width="300" alt="Image" src="https://github.com/user-attachments/assets/e4bdb109-3bb3-4998-bef6-64df8241840f" />
+
+## Vrij 13 ma
