@@ -63,10 +63,112 @@ Aantekeningen:
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/fae13a20-c12e-46b4-9b9f-f41bbca6c632" />
 
+***
+
+## Ma 23 ma
+### Progressive Enhancement
+- [Uitleg over Progressive Enhancement](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#progressive-enhancement)
+- [Strategieën en voorbeelden voor verschillende enhancements](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#strategie%C3%ABn-en-voorbeelden-voor-verschillende-enhancements)
+
+#### Strategieën en voorbeelden voor verschillende enhancements
+
+**De Cascade**
+<br> Browsers negeren CSS values die ze niet kennen. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#de-cascade).
+
+**Feature detection in CSS: @supports**
+<br> Test of een browser een bepaalde feature ondersteunt, voordat je ook _gerelateerde_ properties verandert. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#feature-detection-in-css-supports).
+
+**Media Queries in CSS: @media**
+<br> Met media queries maak je een layout complexer, met bijvoorbeeld meerdere kolommen of animaties. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#media-queries-in-css-media).
+
+**Feature detection in JS**
+<br> In JavaScript kun je controleren of een bepaalde feature ondersteund wordt, voordat je deze gebruikt. Browsers die deze feature niet ondersteunen, zorgen dan niet voor een error. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#feature-detection-in-js).
+
+**Verrijk UI met JS**
+<br> Gebruik client-side JavaScript om een prima werkend formulier in HTML nét iets prettiger te maken. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#verrijk-ui-met-js).
+
+**Verberg UI die JS vereist**
+<br> Als je client-side JavaScript voor functionaliteit gebruikt, en je hebt daar bepaalde UI elementen voor nodig, verberg deze dan eerst in je HTML. Met JavaScript kun je ze tonen. Mocht er iets mis gaan (en dat gebeurt vaker dan je denkt of hoopt), dan heeft je bezoeker in ieder geval geen knoppen die niks doen. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#verberg-ui-die-js-vereist).
+
+**Binnen HTML zelf Progressive Enhancement**
+<br> Veel features in HTML zelf zijn al _progressively enhanced_. Browsers negeren HTML elementen die ze niet kennen. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#gebruik-binnen-html-zelf-progressive-enhancement).
+
+**Polyfills**
+<br> Veel features zijn (tijdelijk) met JavaScript na te maken. Dit worden _polyfills_ genoemd. [Zie voorbeeld](https://github.com/fdnd-task/progressive-enhancement/blob/main/docs/INSTRUCTIONS.md#polyfills).
+
+**Verschil HTML, CSS, JS:**
+
+- Als een HTML element niet wordt herkend door een browser zal standaard een `<span>` worden gerenderd, de content wordt getoond. Een onbekend HTML attibuut zal worden genegeeerd.
+
+- Als een browser CSS niet ondersteunt zal dit worden genegeerd. (Daarom is de Cascade ook zo'n goede strategie om toe te passen als je moderne CSS technieken wil gebruiken)
+
+- Als een browser JS niet ondersteunt of er zit een bug in de code, krijg je een error en stopt het script. Dit betekent dat code onder de error niet wordt uitgevoerd. (Als je dan de HTML goed hebt staan, valt de website automatisch terug naar de laag die het wel goed doet!)
+
+## Di 24 ma
+
+## Wo 25 ma
+### Browsers en Feature detection
+- [Uitleg over Browsers en feature detection](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/browsers-en-feature-detection.md#browsers-en-feature-detection)
+- [Polypane browser](https://polypane.app/)
+- [BrowserStack for Github Students](https://www.browserstack.com/github-students)
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/bc7afbe3-f96c-4f64-a5a2-7757cc6339b7" />
+
+Aantekeningen:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/1a5150fc-81db-4f82-b5ab-c0a458d1f04e" />
+
+#### Web Platform Baseline
+Met de _Web Platform Baseline_ kan je bepalen hoe je technieken kan gebruiken voor je website. Check [caniuse.com](https://caniuse.com/?search=Nesting) wat de baseline van een element/ feature is.
+
+Baseline bestaat uit 3 fases:
+
+- **Limited Availability**
+<br> Als een techniek nieuw is en nog niet door veel browser wordt ondersteund. Je kan de techniek als enhancement gebruiken voor je website. Het zou kunnen dat de techniek en hoe de browsers het implementeren nog gaat veranderen.
+
+- **Newly Available**
+<br> Een technische feature wordt ondersteund door de grote browsers Chrome, Edge, Safari and Firefox. Je kan de techniek als enhancement gebruiken voor je website.
+
+- **Widely Available**
+<br> Als een feature meer dan 30 maanden wordt ondersteund door de grote browsers kan je de techniek veilig gebruiken.
+
+## Do 26 ma 
+
+## Vrij 27 ma
+### We ❤️ Web - Bram Duvigneau - Toegankelijkheid (blind)
+> "Code was nooit het moeilijkste deel van je vak"
+
+- Een LLM is getraind op wat er al was, jij bent getraind op wat je hebt meegemaakt
+- Waymo zelfrijdende auto's zijn handig voor blinde mensen, zeker als je een blinde geleide hond hebt
+- Meta Glasses worden door veel blinden gebruikt
+- Robot honden zijn handig, maar ze missen het instinct van een echte hond bijvoorbeeld het herkennen van de omgeving en daar op reageren
+
+*** 
+
+## Ma 30 ma
+### User Preferences
+[Uitleg over User preferences](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/user-preferences.md#user-preferences)
+
+> "Een _media query_ ‘luistert’ naar de instellingen van de gebruiker. Zo kan je een andere layout of kleurenschema laten zien als gebruikers dit hebben ingesteld."
+
+[Media Queries Level 5](https://www.w3.org/TR/mediaqueries-5/#media)
+
+In de level 5 user preference media features kan je in CSS rekening houden met verschillende gebruikersinstellingen, zoals:
+
+- prefers-reduced-motion
+- prefers-reduced-transparency
+- prefers-contrast
+- forced-colors
+- prefers-color-scheme
+- prefers-reduced-data
+- inverted-colors (color media features)
 
 
 
 
+## Di 31 ma
+
+## Wo 01 apr
 
 ## Do 02 Apr
 ### Retrospect sprint 9
@@ -135,3 +237,5 @@ Aantekeningen:
 25) Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection. 😅
 
 Totaal aantal puntent: 46
+
+## Vrij 03 apr
