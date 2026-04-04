@@ -1,3 +1,34 @@
+## Ma 16 ma
+### Sprint planning en User Generated Content
+- [Uitleg sprint planning](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/sprint-planning.md#sprint-planning)
+- [Uitleg User Generated Content](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/user-generated-content.md#user-generated-content)
+
+#### Begin Progressive Enhancement
+
+> Progressive Enhancement is een coding strategie, waarmee je er voor kunt zorgen dat je website het _altijd_ doet, voor _iedereen_.
+
+**3 Staps strategie:**
+1. Bouw de functionaliteit robuust, met de simpelste techniek (HTML en Server-Side Rendering)​
+2. Voeg Baseline CSS voor de huisstijl toe​
+3. _Enhance_ de functionaliteit geleidelijk voor een betere User Experience​ (De leukste stap. Met moderne CSS en client-side JS.)
+
+## Di 17 ma
+### 14e CSS Challenge: Customizable selects
+[14e CSS Challenge, Customizable selects, met oefeningen voor het leren en begrijpen van "Customizable selects" in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_select.md)
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/842c1516-0be8-4f5e-ab89-fed190d224fa" />
+
+
+> Bron: [Updates to the customizable select API - @Una Kravets](https://una.im/select-updates/)
+
+Aantekeningen:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/c81bde2a-b776-4147-95e4-93879bc0e1f0" />
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/49a4f346-a612-40a4-9f1d-0ee55b524ade" />
+
+
+
 
 ## Do 02 Apr
 ### Retrospect sprint 9
