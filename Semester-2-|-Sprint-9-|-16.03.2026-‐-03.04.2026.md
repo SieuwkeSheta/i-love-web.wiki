@@ -27,6 +27,44 @@ Aantekeningen:
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/49a4f346-a612-40a4-9f1d-0ee55b524ade" />
 
+## Wo 18 ma
+### UI states voor POST interacties
+[Uitleg UI states voor POST interactie](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/blob/main/docs/ui-states.md#ui-states-voor-post-interactie)
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/888f248e-9f96-4977-a4c9-202b70010a9f" />
+
+>_"Verschillende states van dezelfde pagina."_
+> <br> Bron: [How to fix a bad user interface - @Scott Hurff](https://www.scotthurff.com/posts/why-your-user-interface-is-awkward-youre-ignoring-the-ui-stack/)_
+
+**Overzicht UI states:**
+1. Loading State - als er iets aan het laden is
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/5ec95644-122b-4f58-b5af-fcfee4130a74" />
+
+2. Partial State - Een incomplete of een transititie naar volledige data
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/9d82130c-ee18-4cc8-93fe-f93226d08f27" />
+
+3. Error State - als er iets is fout gegaan
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/6ca5663d-8682-4262-bc05-8509c17a7cde" />
+
+4. Ideal state - hoe de pagina er uit moet komen te zien in de beste omstandigheden
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/6272f9e3-75fc-4767-ac39-a446c3e7869a" />
+
+5. Empty State - als er nog niets is gepost
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/b139a666-77c1-4a32-9a12-df4a4ee559ba" />
+
+6. Succes State - als een post is gelukt
+<br> <img width="200" alt="image" src="https://github.com/user-attachments/assets/d44eab66-6344-4101-82a6-37f1dc9f0cf0" />
+
+## Do 19 ma
+
+## Vrij 20 ma
+### Practicum GET & POST 
+Aantekeningen:
+
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/fae13a20-c12e-46b4-9b9f-f41bbca6c632" />
+
+
+
 
 
 
