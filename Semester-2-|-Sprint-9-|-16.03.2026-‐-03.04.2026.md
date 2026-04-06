@@ -238,4 +238,4 @@ In de level 5 user preference media features kan je in CSS rekening houden met v
 
 Totaal aantal puntent: 46
 
-## Vrij 03 apr
+## 🐣 Vrij 03 apr 🐣
