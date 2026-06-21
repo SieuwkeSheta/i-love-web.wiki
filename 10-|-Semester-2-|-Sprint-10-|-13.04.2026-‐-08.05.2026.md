@@ -65,7 +65,7 @@ Je kunt gebruik maken van `portrait` en `landscape`.
 </picture>
 ```
 
-### The web we want
+### 📱The web you want💻
 <img width="300" alt="shared image (6)" src="https://github.com/user-attachments/assets/e1a21f32-382b-4384-a3a1-7f64dd17ad14" />
 
 
