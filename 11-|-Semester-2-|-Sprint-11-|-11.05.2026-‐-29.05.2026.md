@@ -124,6 +124,6 @@ btn.addEventListener('click', function() {
 
 ## Vrij 22 mei
 ### We ❤️ Web - [Joes Koppers](https://use.media/) - Creative technologie
-- Het scherm heeft eindeloze mogelijkheden in tegenstelling tot het grafisch ontwerp van vroeger --> ivm bewegen op een scherm, het hoeft niet stgatisch.
+- Het scherm heeft eindeloze mogelijkheden in tegenstelling tot het grafisch ontwerp van vroeger --> ivm bewegen op een scherm, het hoeft niet statisch.
 
 
