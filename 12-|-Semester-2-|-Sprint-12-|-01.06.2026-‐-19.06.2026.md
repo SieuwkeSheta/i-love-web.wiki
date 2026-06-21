@@ -1,3 +1,79 @@
+## Ma 01 juni
+### Briefing/ debriefing Coding the Curbs
+
+Voor de opdracht 'Proof of Concept' heb ik opdrachtgever 'Coding the Curbs'.
+- [Google docs link voorbereiding briefing, debriefing en bewerkte debriefing](https://docs.google.com/document/d/1qOmETPOWGF76HkUXekVKfqQMtqsB7My6-_QMLrhiOhQ/edit?tab=t.0#heading=h.7j3ro3owmrau)
+
+## Di 02 juni
+### 16e CSS Challenge: Anchor positioning
+[16e CSS Challenge, Anchor positioning, met oefeningen voor het leren en begrijpen van "Anchor positioning" in CSS](https://github.com/fdnd-task/css-challenges/blob/main/docs/challenge_anchor.md)
+
+[Una's anchor postioning tool](https://chrome.dev/anchor-tool/)
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/3d64dc89-3a4a-43ce-ba29-86ce47ce9251" />
+
+>_Voorbeeld van Una's website_
+
+Code Voorbeelden:
+```HTML
+HTML
+
+<section>
+	<div>⚓️</div>
+	<div>⛵️ happetee</div>
+</section>
+```
+
+```CSS
+CSS
+
+/* HET ANKER */
+div:nth-of-type(1) {
+	width:2em;
+	height:2em;
+	
+	anchor-name: --anker; /*custom naam */
+	
+}
+
+/* DE BOOT */
+div:nth-of-type(2) {
+	width:fit-content;
+	height:2em;
+	
+	
+ 	position: fixed; /* kan ook in 'absolute' */
+	position-anchor: --anker;	/* plaats hier custom naam */
+	position-area: block-start; /* positie vanaf target */
+	margin: .5em;
+	position-try-fallbacks: flip-block; /* als het anker niet past */
+}
+
+```
+
+*** 
+
+## Wo 10 juni
+### 📱The web you want💻
+
+<img width="300" alt="shared image (12)" src="https://github.com/user-attachments/assets/ac755aab-4e2d-464f-ba91-8dbeeff64874" />
+
+<br>
+
+<img width="300" alt="shared image (13)" src="https://github.com/user-attachments/assets/78554cda-8a2f-4f60-95f6-7a83b5a24944" />
+
+
+## Vrij 12 juni
+### We ❤️ Web - Laura van Olst en Marcel Zagwijn - [Bikkelhart](https://www.bikkelhart.com/)
+- Synthetic User research = Geen echte gebruikers maar AI
+
+Gebruik synthetic user research:
+1. Persona aanmaken
+2. Feedback vragen
+3. Eventuele extra data aanleveren
+
+[Synthetic user research opdracht in Teams](https://teams.microsoft.com/l/message/19:uPOnZx7Sopz7c1C-mYYD996Y7HnqPdMbixKMaByGNOs1@thread.tacv2/1781263742834?tenantId=0907bb1e-21fc-476f-8843-02d09ceb59a7&groupId=08453d9c-07da-4d65-927e-fe7917afafb5&parentMessageId=1781263742834&teamName=FDND%202526&channelName=General&createdTime=1781263742834)
+
 ## Vrij 19 juni
 ### Retrospect sprint 12
 #### Evaluatie zelftest sprint 12
