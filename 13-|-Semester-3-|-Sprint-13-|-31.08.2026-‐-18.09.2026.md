@@ -42,3 +42,45 @@ De HTML in de volgende code is wat er op elke pagina wordt weergeven.
 
 {@render children()}
 ```
+
+## Ma 07 sep
+### Prioriteren 
+- [Uitleg over prioriteren](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Prioriteren)
+
+#### Epics & User stories
+
+Epics zijn grote stukken werk die kunnen worden opgesplitst in User stories, de User stories kunnen worden opgesplitst in Taken.
+
+**Epic**
+<br>Een Epic is een grote, overkoepelende taak of functionaliteit die te groot is om in één keer op te pakken.
+>(bijv. "Gebruikers kunnen inloggen en hun profiel beheren")
+
+**User story**
+<br>Een User story is een korte en eenvoudige beschrijving van een softwarefunctie, geschreven vanuit het oogpunt van de eindgebruiker.
+>_Template: Als [type gebruiker] wil ik [doel], zodat [reden]._
+
+>(bijv. "Als ingelogde gebruiker wil ik mijn profielgegevens kunnen wijzigen, zodat ik mijn persoonlijke informatie kan updaten")
+
+**Taken**
+<br>Uit User stories kunnen taken worden afgeleid. Deze taken zijn specifieke acties die nodig zijn om de vereiste functionaliteiten te realiseren.
+
+>bijv.:
+> - Ontwerp en implementeer een "Bewerk profiel"-pagina.
+> - Voeg een formulier toe om naam, e-mail en adres te wijzigen.
+> - Zorg voor validatie van het formulier.
+> - Implementeer back-end API om profielwijzigingen op te slaan.
+> - Test de functionaliteit en de mobiele versie
+
+#### Planning Poker
+Planning poker is een tool om gezamelijk het werk op basis van complexiteit in inspanning in te schatten. Na het schrijven van de User stories ga je gezamenlijk in schatten hoeveel werk er in elke user story gaat zitten. 
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/19d59751-ed22-42c7-9362-456b3cd72093" />
+
+>_Tekening van een voorbeeld van Planning poker - @[https://planningpoker.org](https://planningpoker.org/planning-poker-a-comprehensive-guide-to-agile-estimation/)_
+
+#### MoSCoW Prioriteren
+Met MoSCoW bepaal je welke user stories of taken belangrijker zijn dan andere:
+- Must have
+- Should have
+- Could have
+- Won’t have (this time)
